@@ -1,0 +1,11 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26268    Patient: Kofi Park (fictional)
+Date of procedure: 2026-05-13
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: diffuse large B-cell lymphoma, excisional lymph node biopsy.
+Tumor cells are positive for CD20.
+Family history of breast and colon cancer.
+Comment: the differential diagnosis includes metastasis from the lung.
+Pathologic stage group: I
+ICD-10-CM: C83.3
+Electronically signed by the attending pathologist (fictional).

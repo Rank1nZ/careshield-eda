@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26335    Patient: Eli Kim (fictional)
+Date of procedure: 2026-05-10
+Clinical history: screening finding.
+FINAL DIAGNOSIS: uterine serous carcinoma, total hysterectomy specimen.
+Family history of breast and colon cancer.
+Comment: the differential diagnosis includes metastasis from the uterus.
+AJCC stage I
+ICD-10-CM: C54.1
+Electronically signed by the attending pathologist (fictional).

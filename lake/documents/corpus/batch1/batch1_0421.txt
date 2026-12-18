@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26421    Patient: Mei Moss (fictional)
+Date of procedure: 2026-11-12
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: poorly differentiated carcinoma, primary site favored to be thyroid, see comment.
+Extrathyroidal extension absent.
+Two lymph nodes are involved by tumor.
+Comment: the differential diagnosis includes metastasis from the prostate.
+Pathologic stage group: IV
+Electronically signed by the attending pathologist (fictional).

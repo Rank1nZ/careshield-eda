@@ -1,0 +1,11 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26360    Patient: Nora Ford (fictional)
+Date of procedure: 2026-05-04
+Clinical history: screening finding.
+FINAL DIAGNOSIS: endometrioid adenocarcinoma of the endometrium, FIGO grade 1.
+Myometrial invasion less than half.
+Two lymph nodes are involved by tumor.
+Comment: the differential diagnosis includes metastasis from the bone marrow.
+Pathologic stage group: III
+ICD-10-CM: C54.1
+Electronically signed by the attending pathologist (fictional).

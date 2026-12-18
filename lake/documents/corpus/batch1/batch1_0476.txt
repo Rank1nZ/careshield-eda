@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26476    Patient: Mei Cruz (fictional)
+Date of procedure: 2026-02-12
+Clinical history: screening finding.
+FINAL DIAGNOSIS: chronic lymphocytic leukemia, peripheral blood and marrow.
+Flow cytometry confirms a clonal population.
+Family history of breast and colon cancer.
+Pathologic stage group: II
+ICD-10-CM: C91.1
+Electronically signed by the attending pathologist (fictional).

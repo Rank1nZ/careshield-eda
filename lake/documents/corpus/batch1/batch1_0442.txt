@@ -1,0 +1,11 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26442    Patient: Dana Park (fictional)
+Date of procedure: 2026-07-22
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: chronic lymphocytic leukemia, peripheral blood and marrow.
+Flow cytometry confirms a clonal population.
+Two lymph nodes are involved by tumor.
+Comment: the differential diagnosis includes metastasis from the breast.
+AJCC stage III
+ICD-10-CM: C91.1
+Electronically signed by the attending pathologist (fictional).

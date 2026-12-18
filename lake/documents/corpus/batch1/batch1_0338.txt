@@ -1,0 +1,11 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26338    Patient: Omar Hale (fictional)
+Date of procedure: 2026-05-15
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: poorly differentiated carcinoma, primary site favored to be uterus, see comment.
+Myometrial invasion less than half.
+Bone scan negative.
+Comment: the differential diagnosis includes metastasis from the lung.
+Pathologic stage group: I
+ICD-10-CM: C54.1
+Electronically signed by the attending pathologist (fictional).

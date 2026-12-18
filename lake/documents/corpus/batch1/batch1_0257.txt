@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26257    Patient: Lena Abbott (fictional)
+Date of procedure: 2026-02-21
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: follicular lymphoma, grade 2, cervical lymph node.
+Tumor cells are positive for CD20.
+Two lymph nodes are involved by tumor.
+Pathologic stage group: III
+ICD-10-CM: C83.3
+Electronically signed by the attending pathologist (fictional).

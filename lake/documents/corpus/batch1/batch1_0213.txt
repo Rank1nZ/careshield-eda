@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26213    Patient: Mei Ito (fictional)
+Date of procedure: 2026-03-08
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: invasive urothelial carcinoma of the bladder wall.
+History of benign thyroid nodule.
+AJCC stage 0
+ICD-10-CM: C67.9
+Electronically signed by the attending pathologist (fictional).

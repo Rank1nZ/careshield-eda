@@ -1,0 +1,283 @@
+{
+ "data": {
+  "counties_total": 3143,
+  "counties_modelled": 2956,
+  "states_modelled": 49,
+  "states_missing": [
+   "KY",
+   "PA"
+  ]
+ },
+ "M1": {
+  "baseline_mae": 1.3094828572788813,
+  "A: lifestyle and state context | Linear regression": {
+   "r2": 0.357,
+   "r2_sd": 0.089,
+   "mae": 1.016,
+   "rmse": 1.304
+  },
+  "A: lifestyle and state context | Random forest": {
+   "r2": 0.357,
+   "r2_sd": 0.113,
+   "mae": 1.004,
+   "rmse": 1.295
+  },
+  "A: lifestyle and state context | Gradient boosting": {
+   "r2": 0.346,
+   "r2_sd": 0.139,
+   "mae": 1.008,
+   "rmse": 1.302
+  },
+  "B: full chronic-disease profile | Linear regression": {
+   "r2": 0.901,
+   "r2_sd": 0.02,
+   "mae": 0.4,
+   "rmse": 0.509
+  },
+  "B: full chronic-disease profile | Random forest": {
+   "r2": 0.826,
+   "r2_sd": 0.021,
+   "mae": 0.503,
+   "rmse": 0.677
+  },
+  "B: full chronic-disease profile | Gradient boosting": {
+   "r2": 0.856,
+   "r2_sd": 0.019,
+   "mae": 0.457,
+   "rmse": 0.615
+  },
+  "selected": "B: full chronic-disease profile | Linear regression",
+  "permutation_importance": {
+   "CHD": 1.752,
+   "DIABETES": 0.441,
+   "COPD": 0.334,
+   "LPA": 0.281,
+   "HIGHCHOL": 0.148,
+   "MHLTH": 0.101,
+   "STROKE": 0.082,
+   "CSMOKING": 0.064,
+   "SLEEP": 0.019,
+   "OBESITY": 0.017,
+   "BINGE": 0.003,
+   "pct_65_plus": 0.003,
+   "median_household_income": -0.001
+  },
+  "standardized_coefficients": {
+   "CSMOKING": -0.29,
+   "BINGE": 0.073,
+   "LPA": -0.613,
+   "OBESITY": 0.153,
+   "MHLTH": -0.38,
+   "SLEEP": -0.156,
+   "CHD": 1.513,
+   "COPD": 0.672,
+   "DIABETES": -0.742,
+   "HIGHCHOL": 0.44,
+   "STROKE": -0.329,
+   "pct_65_plus": 0.095,
+   "median_household_income": 0.018
+  }
+ },
+ "M2": {
+  "features": [
+   "CSMOKING",
+   "BINGE",
+   "LPA",
+   "OBESITY",
+   "MHLTH",
+   "SLEEP",
+   "DIABETES",
+   "CHD",
+   "COPD",
+   "CANCER"
+  ],
+  "silhouette_by_k": {
+   "2": 0.313,
+   "3": 0.237,
+   "4": 0.224,
+   "5": 0.198,
+   "6": 0.195,
+   "7": 0.176
+  },
+  "k": 4,
+  "segments": [
+   {
+    "no": 1,
+    "name": "Low chronic risk",
+    "counties": 570,
+    "adults": 139727420,
+    "profile": {
+     "CSMOKING": 11.8,
+     "BINGE": 17.2,
+     "LPA": 21.8,
+     "OBESITY": 31.9,
+     "MHLTH": 15.8,
+     "SLEEP": 33.2,
+     "DIABETES": 10.3,
+     "CHD": 5.9,
+     "COPD": 5.9,
+     "CANCER": 8.2
+    }
+   },
+   {
+    "no": 2,
+    "name": "Moderate risk, high distress and short sleep",
+    "counties": 871,
+    "adults": 73127196,
+    "profile": {
+     "CSMOKING": 15.9,
+     "BINGE": 15.9,
+     "LPA": 29.0,
+     "OBESITY": 38.4,
+     "MHLTH": 17.8,
+     "SLEEP": 37.5,
+     "DIABETES": 13.4,
+     "CHD": 7.2,
+     "COPD": 8.1,
+     "CANCER": 8.2
+    }
+   },
+   {
+    "no": 3,
+    "name": "Older profile: high cancer and heart disease",
+    "counties": 804,
+    "adults": 22102930,
+    "profile": {
+     "CSMOKING": 14.8,
+     "BINGE": 16.1,
+     "LPA": 26.7,
+     "OBESITY": 36.4,
+     "MHLTH": 15.5,
+     "SLEEP": 32.2,
+     "DIABETES": 13.2,
+     "CHD": 8.4,
+     "COPD": 8.5,
+     "CANCER": 10.7
+    }
+   },
+   {
+    "no": 4,
+    "name": "High chronic risk",
+    "counties": 711,
+    "adults": 13283521,
+    "profile": {
+     "CSMOKING": 20.1,
+     "BINGE": 13.5,
+     "LPA": 35.1,
+     "OBESITY": 41.8,
+     "MHLTH": 19.1,
+     "SLEEP": 39.7,
+     "DIABETES": 17.1,
+     "CHD": 9.3,
+     "COPD": 11.0,
+     "CANCER": 8.8
+    }
+   }
+  ],
+  "pca_explained": [
+   0.579,
+   0.198
+  ],
+  "high_risk_segment_for_cancer": 3
+ },
+ "state_scores_operating": [
+  {
+   "state_code": "CT",
+   "predicted_cancer_pct": 8.335,
+   "observed_cancer_pct": 8.499,
+   "dominant_segment": 1.0,
+   "pct_adults_high_risk_seg": 0.0,
+   "risk_index": 1.048
+  },
+  {
+   "state_code": "MA",
+   "predicted_cancer_pct": 8.354,
+   "observed_cancer_pct": 8.534,
+   "dominant_segment": 1.0,
+   "pct_adults_high_risk_seg": 5.418,
+   "risk_index": 1.05
+  },
+  {
+   "state_code": "NJ",
+   "predicted_cancer_pct": 7.948,
+   "observed_cancer_pct": 7.454,
+   "dominant_segment": 1.0,
+   "pct_adults_high_risk_seg": 1.08,
+   "risk_index": 0.999
+  },
+  {
+   "state_code": "NY",
+   "predicted_cancer_pct": 7.991,
+   "observed_cancer_pct": 7.718,
+   "dominant_segment": 1.0,
+   "pct_adults_high_risk_seg": 4.13,
+   "risk_index": 1.005
+  }
+ ],
+ "M3": {
+  "series": 612,
+  "windows": [
+   "2017-2019 (train 2010-2016)",
+   "2021-2023 (train 2010-2019)"
+  ],
+  "mape_pct": {
+   "2017-2019 (train 2010-2016)": {
+    "Naive (last observed year)": 6.46,
+    "Mean of last 3 years": 7.07,
+    "Linear trend (OLS on year)": 7.74,
+    "Damped trend (3-year mean + half slope)": 6.9
+   },
+   "2021-2023 (train 2010-2019)": {
+    "Naive (last observed year)": 6.8,
+    "Mean of last 3 years": 6.83,
+    "Linear trend (OLS on year)": 7.88,
+    "Damped trend (3-year mean + half slope)": 6.55
+   }
+  },
+  "mape_avg_pct": {
+   "Naive (last observed year)": 6.63,
+   "Mean of last 3 years": 6.95,
+   "Linear trend (OLS on year)": 7.81,
+   "Damped trend (3-year mean + half slope)": 6.72
+  },
+  "selected": "Naive (last observed year)",
+  "forecast_years": [
+   2024,
+   2025,
+   2026,
+   2027
+  ],
+  "exposure_insured_persons": 723,
+  "expected_2027_by_state": [
+   {
+    "state_code": "CT",
+    "predicted_claim_count": 0.48,
+    "predicted_claim_amount": 10787.8
+   },
+   {
+    "state_code": "MA",
+    "predicted_claim_count": 0.5,
+    "predicted_claim_amount": 9992.39
+   },
+   {
+    "state_code": "NJ",
+    "predicted_claim_count": 0.91,
+    "predicted_claim_amount": 19475.15
+   },
+   {
+    "state_code": "NY",
+    "predicted_claim_count": 2.09,
+    "predicted_claim_amount": 45518.51
+   },
+   {
+    "state_code": "PA",
+    "predicted_claim_count": 0.9,
+    "predicted_claim_amount": 18535.25
+   }
+  ],
+  "expected_2027_total": {
+   "count": 4.88,
+   "amount": 104309.0
+  }
+ }
+}

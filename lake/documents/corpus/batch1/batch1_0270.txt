@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26270    Patient: Gus Novak (fictional)
+Date of procedure: 2026-03-16
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: diffuse large B-cell lymphoma, excisional lymph node biopsy.
+Tumor cells are positive for CD20.
+Family history of breast and colon cancer.
+AJCC stage I
+ICD-10-CM: C82.9
+Electronically signed by the attending pathologist (fictional).

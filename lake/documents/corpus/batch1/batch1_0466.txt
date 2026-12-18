@@ -1,0 +1,11 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26466    Patient: Hana Ortiz (fictional)
+Date of procedure: 2026-11-01
+Clinical history: screening finding.
+FINAL DIAGNOSIS: chronic lymphocytic leukemia, peripheral blood and marrow.
+Flow cytometry confirms a clonal population.
+Small lung nodules are noted on imaging.
+Comment: the differential diagnosis includes metastasis from the prostate.
+AJCC stage III
+ICD-10-CM: C92.0
+Electronically signed by the attending pathologist (fictional).

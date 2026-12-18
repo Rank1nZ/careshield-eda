@@ -1,0 +1,6 @@
+SYNTHETIC SAMPLE - CALL_TRANSCRIPT
+Channel: PHONE   Time: 2026-02-04 16:46:00
+Policy: CS-00000146   Topic: BILLING
+
+Customer: Hi, I was charged twice this month for my premium.
+Agent: I can see two payments on your invoice. I will refund the duplicate within five business days.

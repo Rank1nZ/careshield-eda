@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26447    Patient: Fatima Ford (fictional)
+Date of procedure: 2026-02-26
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: poorly differentiated carcinoma, primary site favored to be bone marrow, see comment.
+Flow cytometry confirms a clonal population.
+Metastatic deposits are seen in the liver.
+Pathologic stage group: II
+ICD-10-CM: C92.0
+Electronically signed by the attending pathologist (fictional).

@@ -1,0 +1,8 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26181    Patient: Chen Lopez (fictional)
+Date of procedure: 2026-11-20
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: superficial spreading melanoma of the right arm.
+No evidence of disease in the contralateral side.
+Pathologic stage group: II
+Electronically signed by the attending pathologist (fictional).

@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26431    Patient: Hana Baker (fictional)
+Date of procedure: 2026-06-06
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: papillary thyroid carcinoma, total thyroidectomy.
+Prior basal cell carcinoma of the face, excised.
+Comment: the differential diagnosis includes metastasis from the colon.
+Pathologic stage group: 0
+ICD-10-CM: C73
+Electronically signed by the attending pathologist (fictional).

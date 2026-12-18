@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26439    Patient: Chen Baker (fictional)
+Date of procedure: 2026-04-01
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: follicular carcinoma of the thyroid gland.
+Bone scan negative.
+Comment: the differential diagnosis includes metastasis from the skin.
+AJCC stage I
+ICD-10-CM: C73
+Electronically signed by the attending pathologist (fictional).

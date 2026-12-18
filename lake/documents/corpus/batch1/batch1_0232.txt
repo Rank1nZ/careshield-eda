@@ -1,0 +1,11 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26232    Patient: Ana Ford (fictional)
+Date of procedure: 2026-09-27
+Clinical history: screening finding.
+FINAL DIAGNOSIS: poorly differentiated carcinoma, primary site favored to be bladder, see comment.
+Detrusor muscle present and involved.
+Two lymph nodes are involved by tumor.
+Comment: the differential diagnosis includes metastasis from the skin.
+AJCC stage IV
+ICD-10-CM: C67.9
+Electronically signed by the attending pathologist (fictional).

@@ -1,0 +1,15 @@
+{% extends "base.html" %}{% block title %}Underwriting{% endblock %}
+{% block content %}
+<h1>Underwriting queue</h1>
+<p class="sub">Applications referred by the rules engine (UC6). {{ apps|length }} waiting.</p>
+<table><tr><th>Application</th><th>Submitted</th><th>Applicant</th><th>Plan</th><th>Answers</th><th>Documents</th><th>Decision</th></tr>
+{% for a in apps %}<tr><td>{{ a.application_id }}</td><td>{{ a.submitted_date }}</td><td>{{ a.customer.first_name }} {{ a.customer.last_name }}<br><span class="sub">{{ a.customer.date_of_birth }}</span></td>
+<td>{{ a.plan.plan_name }}<br>{{ a.quoted_monthly_premium|money }}</td>
+<td>{% for k, v in (a.health_answers or {}).items() %}{% if v %}<span class="tag p3">{{ k|replace('_',' ') }}</span> {% endif %}{% endfor %}</td>
+<td>{% for l in a.document_links %}{{ l.purpose }}<br>{% endfor %}</td>
+<td><form method="post" action="{{ url_for('staff.underwriting_decide', application_id=a.application_id) }}">
+<select name="employee_id">{% for u in underwriters %}<option value="{{ u.employee_id }}">{{ u.name }}</option>{% endfor %}</select>
+<button name="decision" value="approve">Approve</button> <button name="decision" value="decline" class="danger">Decline</button></form></td></tr>
+{% else %}<tr><td colspan="7">No application is waiting.</td></tr>{% endfor %}
+</table>
+{% endblock %}

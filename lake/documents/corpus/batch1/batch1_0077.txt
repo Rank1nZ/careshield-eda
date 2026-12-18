@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26077    Patient: Kofi Gupta (fictional)
+Date of procedure: 2026-02-06
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: prostatic adenocarcinoma in 6 of 12 core biopsies.
+Perineural invasion present.
+Prior basal cell carcinoma of the face, excised.
+Pathologic stage group: III
+ICD-10-CM: C61
+Electronically signed by the attending pathologist (fictional).

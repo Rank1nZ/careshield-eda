@@ -1,0 +1,11 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26084    Patient: Mei Kim (fictional)
+Date of procedure: 2026-04-15
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: squamous cell carcinoma of the right lower lobe bronchus.
+Visceral pleural invasion not identified.
+History of benign thyroid nodule.
+Comment: the differential diagnosis includes metastasis from the colon.
+Pathologic stage group: III
+ICD-10-CM: C34.3
+Electronically signed by the attending pathologist (fictional).

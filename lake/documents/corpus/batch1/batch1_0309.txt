@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26309    Patient: Lena Ortiz (fictional)
+Date of procedure: 2026-02-02
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: papillary renal cell carcinoma, partial nephrectomy.
+Metastatic deposits are seen in the liver.
+Pathologic stage group: IV
+ICD-10-CM: C64.1
+Electronically signed by the attending pathologist (fictional).

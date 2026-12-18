@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26275    Patient: Fatima Park (fictional)
+Date of procedure: 2026-07-07
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: follicular lymphoma, grade 2, cervical lymph node.
+Tumor cells are positive for CD20.
+Small lung nodules are noted on imaging.
+Pathologic stage group: I
+ICD-10-CM: C83.3
+Electronically signed by the attending pathologist (fictional).

@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26135    Patient: Ana Abbott (fictional)
+Date of procedure: 2026-07-06
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: rectal adenocarcinoma invading the muscularis propria.
+Family history of breast and colon cancer.
+AJCC stage II
+ICD-10-CM: C20
+Electronically signed by the attending pathologist (fictional).

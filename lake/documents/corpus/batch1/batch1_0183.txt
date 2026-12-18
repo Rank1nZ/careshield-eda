@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26183    Patient: Omar Baker (fictional)
+Date of procedure: 2026-11-01
+Clinical history: screening finding.
+FINAL DIAGNOSIS: malignant melanoma of the skin of the back, Breslow thickness 2.1 mm.
+Mitotic rate 3 per square millimetre.
+Family history of breast and colon cancer.
+Pathologic stage group: II
+ICD-10-CM: C43.6
+Electronically signed by the attending pathologist (fictional).

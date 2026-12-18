@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26022    Patient: Chen Baker (fictional)
+Date of procedure: 2026-07-14
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: ductal carcinoma of the breast with lymphovascular invasion.
+No evidence of disease in the contralateral side.
+Pathologic stage group: II
+ICD-10-CM: C50.2
+Electronically signed by the attending pathologist (fictional).

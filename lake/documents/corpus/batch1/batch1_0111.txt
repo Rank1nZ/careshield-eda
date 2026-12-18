@@ -1,0 +1,11 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26111    Patient: Ana Jones (fictional)
+Date of procedure: 2026-09-25
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: poorly differentiated carcinoma, primary site favored to be lung, see comment.
+Visceral pleural invasion not identified.
+No evidence of disease in the contralateral side.
+Comment: the differential diagnosis includes metastasis from the thyroid.
+AJCC stage III
+ICD-10-CM: C34.3
+Electronically signed by the attending pathologist (fictional).

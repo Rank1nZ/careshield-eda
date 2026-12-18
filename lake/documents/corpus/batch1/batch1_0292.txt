@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26292    Patient: Fatima Kim (fictional)
+Date of procedure: 2026-04-09
+Clinical history: screening finding.
+FINAL DIAGNOSIS: papillary renal cell carcinoma, partial nephrectomy.
+No evidence of disease in the contralateral side.
+Comment: the differential diagnosis includes metastasis from the bone marrow.
+Pathologic stage group: I
+ICD-10-CM: C64.9
+Electronically signed by the attending pathologist (fictional).

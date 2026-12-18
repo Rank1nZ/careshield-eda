@@ -1,0 +1,11 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26024    Patient: Eli Park (fictional)
+Date of procedure: 2026-01-16
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: ductal carcinoma of the breast with lymphovascular invasion.
+Estrogen receptor positive.
+Family history of breast and colon cancer.
+Comment: the differential diagnosis includes metastasis from the lung.
+Pathologic stage group: III
+ICD-10-CM: C50.2
+Electronically signed by the attending pathologist (fictional).

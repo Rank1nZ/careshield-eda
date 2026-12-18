@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26457    Patient: Lena Cruz (fictional)
+Date of procedure: 2026-01-28
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: chronic lymphocytic leukemia, peripheral blood and marrow.
+Two lymph nodes are involved by tumor.
+Pathologic stage group: IV
+ICD-10-CM: C92.0
+Electronically signed by the attending pathologist (fictional).

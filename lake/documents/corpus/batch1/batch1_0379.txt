@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26379    Patient: Gus Jones (fictional)
+Date of procedure: 2026-05-19
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: poorly differentiated carcinoma, primary site favored to be pancreas, see comment.
+Perineural invasion is extensive.
+Family history of breast and colon cancer.
+Pathologic stage group: I
+ICD-10-CM: C25.0
+Electronically signed by the attending pathologist (fictional).

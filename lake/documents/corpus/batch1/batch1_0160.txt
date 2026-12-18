@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26160    Patient: Eli Cruz (fictional)
+Date of procedure: 2026-03-19
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: adenocarcinoma of the sigmoid colon, moderately differentiated.
+Two lymph nodes are involved by tumor.
+Pathologic stage group: III
+ICD-10-CM: C18.2
+Electronically signed by the attending pathologist (fictional).

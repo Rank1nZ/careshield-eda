@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26154    Patient: Ivan Jones (fictional)
+Date of procedure: 2026-02-18
+Clinical history: screening finding.
+FINAL DIAGNOSIS: adenocarcinoma of the sigmoid colon, moderately differentiated.
+Small lung nodules are noted on imaging.
+AJCC stage II
+ICD-10-CM: C18.2
+Electronically signed by the attending pathologist (fictional).

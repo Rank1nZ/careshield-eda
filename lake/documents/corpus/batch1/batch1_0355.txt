@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26355    Patient: Ben Jones (fictional)
+Date of procedure: 2026-02-16
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: uterine serous carcinoma, total hysterectomy specimen.
+Myometrial invasion less than half.
+Small lung nodules are noted on imaging.
+Pathologic stage group: 0
+ICD-10-CM: C55
+Electronically signed by the attending pathologist (fictional).

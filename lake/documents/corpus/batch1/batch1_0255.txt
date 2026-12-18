@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26255    Patient: Ivan Jones (fictional)
+Date of procedure: 2026-04-11
+Clinical history: screening finding.
+FINAL DIAGNOSIS: follicular lymphoma, grade 2, cervical lymph node.
+Tumor cells are positive for CD20.
+No evidence of disease in the contralateral side.
+AJCC stage III
+ICD-10-CM: C83.3
+Electronically signed by the attending pathologist (fictional).

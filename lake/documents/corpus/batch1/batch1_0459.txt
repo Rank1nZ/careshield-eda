@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26459    Patient: Ana Jones (fictional)
+Date of procedure: 2026-01-24
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: chronic lymphocytic leukemia, peripheral blood and marrow.
+No evidence of disease in the contralateral side.
+AJCC stage I
+ICD-10-CM: C91.1
+Electronically signed by the attending pathologist (fictional).

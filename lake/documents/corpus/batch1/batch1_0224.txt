@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26224    Patient: Omar Abbott (fictional)
+Date of procedure: 2026-02-23
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: invasive urothelial carcinoma of the bladder wall.
+Detrusor muscle present and involved.
+Family history of breast and colon cancer.
+AJCC stage III
+ICD-10-CM: C67.9
+Electronically signed by the attending pathologist (fictional).

@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26007    Patient: Eli Novak (fictional)
+Date of procedure: 2026-11-11
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: poorly differentiated carcinoma, primary site favored to be breast, see comment.
+Estrogen receptor positive.
+Metastatic deposits are seen in the liver.
+AJCC stage IV
+ICD-10-CM: C50.4
+Electronically signed by the attending pathologist (fictional).

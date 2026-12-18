@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26083    Patient: Chen Ortiz (fictional)
+Date of procedure: 2026-07-02
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: adenocarcinoma of the left upper lobe of the lung.
+No evidence of disease in the contralateral side.
+Pathologic stage group: III
+ICD-10-CM: C34.1
+Electronically signed by the attending pathologist (fictional).

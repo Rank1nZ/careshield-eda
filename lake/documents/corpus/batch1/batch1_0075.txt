@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26075    Patient: Ana Gupta (fictional)
+Date of procedure: 2026-05-28
+Clinical history: screening finding.
+FINAL DIAGNOSIS: poorly differentiated carcinoma, primary site favored to be prostate, see comment.
+Perineural invasion present.
+Prior basal cell carcinoma of the face, excised.
+AJCC stage III
+ICD-10-CM: C61
+Electronically signed by the attending pathologist (fictional).

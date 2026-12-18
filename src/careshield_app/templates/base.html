@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}CareShield{% endblock %} · CareShield</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header><div class="bar">
+  <a class="brand" href="{{ url_for('customer.home') }}">CareShield</a>
+  <nav>
+    <span>Customer</span><a href="{{ url_for('customer.quote') }}">Get a quote</a><a href="{{ url_for('customer.new_claim') }}">File a claim</a>
+    <span>Staff</span><a href="{{ url_for('staff.underwriting_queue') }}">Underwriting</a><a href="{{ url_for('staff.claims_queue') }}">Claims queue</a>
+    <span>Operations</span><a href="{{ url_for('ops.dashboard') }}">Pipeline &amp; models</a><a href="{{ url_for('ops.analytics') }}">Analytics</a>
+  </nav>
+</div></header>
+<main>
+  {% for cat, msg in get_flashed_messages(with_categories=true) %}<div class="flash {{ cat }}">{{ msg }}</div>{% endfor %}
+  {% block content %}{% endblock %}
+</main>
+<footer>CareShield course project (CSCI-GA.2433). Synthetic customers and documents only. Staff pages have no sign-in in this prototype; the cloud deployment uses Supabase Auth and Row Level Security.</footer>
+</body>
+</html>

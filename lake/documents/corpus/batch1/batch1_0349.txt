@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26349    Patient: Hana Diaz (fictional)
+Date of procedure: 2026-09-15
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: uterine serous carcinoma, total hysterectomy specimen.
+Bone scan negative.
+Pathologic stage group: II
+ICD-10-CM: C55
+Electronically signed by the attending pathologist (fictional).

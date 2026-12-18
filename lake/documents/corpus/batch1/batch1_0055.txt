@@ -1,0 +1,8 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26055    Patient: Nora Novak (fictional)
+Date of procedure: 2026-06-28
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: acinar adenocarcinoma of the prostate, Gleason score 4+3=7.
+Two lymph nodes are involved by tumor.
+Pathologic stage group: IV
+Electronically signed by the attending pathologist (fictional).

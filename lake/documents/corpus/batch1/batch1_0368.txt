@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26368    Patient: Mei Gupta (fictional)
+Date of procedure: 2026-10-17
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: pancreatic adenocarcinoma, distal pancreatectomy.
+Perineural invasion is extensive.
+History of benign thyroid nodule.
+Pathologic stage group: II
+ICD-10-CM: C25.9
+Electronically signed by the attending pathologist (fictional).

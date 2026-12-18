@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26382    Patient: Chen Lopez (fictional)
+Date of procedure: 2026-05-28
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: pancreatic adenocarcinoma, distal pancreatectomy.
+No evidence of disease in the contralateral side.
+Pathologic stage group: III
+ICD-10-CM: C25.0
+Electronically signed by the attending pathologist (fictional).

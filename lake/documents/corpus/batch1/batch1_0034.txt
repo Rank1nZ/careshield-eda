@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26034    Patient: Pia Ortiz (fictional)
+Date of procedure: 2026-01-14
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: invasive lobular carcinoma, left breast, upper outer quadrant.
+HER2 by IHC 1+.
+Small lung nodules are noted on imaging.
+Pathologic stage group: II
+ICD-10-CM: C50.4
+Electronically signed by the attending pathologist (fictional).

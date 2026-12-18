@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26390    Patient: Nora Gupta (fictional)
+Date of procedure: 2026-04-13
+Clinical history: screening finding.
+FINAL DIAGNOSIS: pancreatic adenocarcinoma, distal pancreatectomy.
+Perineural invasion is extensive.
+Prior basal cell carcinoma of the face, excised.
+Comment: the differential diagnosis includes metastasis from the pancreas.
+Pathologic stage group: III
+Electronically signed by the attending pathologist (fictional).

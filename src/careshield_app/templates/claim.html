@@ -1,0 +1,15 @@
+{% extends "base.html" %}{% block title %}Claim {{ c.claim_number }}{% endblock %}
+{% block content %}
+<h1>Claim {{ c.claim_number }} <span class="tag {{ c.claim_status }}">{{ c.claim_status }}</span></h1>
+<p class="sub">Policy {{ c.policy_number }} · {{ c.cancer_type.cancer_type_name }} · diagnosed {{ c.diagnosis_date }} · benefit claimed {{ c.claimed_amount|money }}
+· handled by {{ c.adjuster.name if c.adjuster else 'unassigned' }}</p>
+{% for l in c.document_links %}{% set e = l.document.extracted or {} %}
+<div class="card"><b>{{ l.purpose|replace('_',' ')|title }}</b> read by {{ l.document.extraction_model }}:
+cancer type {{ e.get('cancer_type_code') }} ({{ '%.0f'|format(100*(e.get('confidence') or 0)) }}% confidence), stage {{ e.get('stage') or 'not found' }},
+ICD-10 {{ e.get('icd10_code') or 'not found' }}{% if e.get('needs_review') %} · <span class="tag p3">checked by an adjuster first</span>{% endif %}</div>
+{% endfor %}
+<h2>Status history</h2>
+<table><tr><th>Time</th><th>Status</th><th>Note</th></tr>
+{% for h in c.history %}<tr><td>{{ h.status_change_ts.strftime('%Y-%m-%d %H:%M') }}</td><td><span class="tag {{ h.claim_status }}">{{ h.claim_status }}</span></td><td>{{ h.note or '' }}</td></tr>{% endfor %}
+</table>
+{% endblock %}

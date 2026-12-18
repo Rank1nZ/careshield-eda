@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26225    Patient: Mei Evans (fictional)
+Date of procedure: 2026-04-10
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: poorly differentiated carcinoma, primary site favored to be bladder, see comment.
+Bone scan negative.
+Comment: the differential diagnosis includes metastasis from the lymph node.
+Pathologic stage group: II
+Electronically signed by the attending pathologist (fictional).

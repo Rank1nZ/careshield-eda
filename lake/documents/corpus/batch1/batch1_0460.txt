@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26460    Patient: Hana Baker (fictional)
+Date of procedure: 2026-08-19
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: chronic lymphocytic leukemia, peripheral blood and marrow.
+Small lung nodules are noted on imaging.
+Comment: the differential diagnosis includes metastasis from the prostate.
+Pathologic stage group: II
+ICD-10-CM: C92.0
+Electronically signed by the attending pathologist (fictional).

@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26475    Patient: Fatima Ortiz (fictional)
+Date of procedure: 2026-06-28
+Clinical history: screening finding.
+FINAL DIAGNOSIS: acute myeloid leukemia, bone marrow biopsy with 45 percent blasts.
+Flow cytometry confirms a clonal population.
+Metastatic deposits are seen in the liver.
+AJCC stage II
+Electronically signed by the attending pathologist (fictional).

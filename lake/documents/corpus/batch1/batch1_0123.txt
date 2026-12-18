@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26123    Patient: Omar Moss (fictional)
+Date of procedure: 2026-04-16
+Clinical history: screening finding.
+FINAL DIAGNOSIS: adenocarcinoma of the ascending colon.
+Metastatic deposits are seen in the liver.
+Comment: the differential diagnosis includes metastasis from the bone marrow.
+AJCC stage IV
+ICD-10-CM: C20
+Electronically signed by the attending pathologist (fictional).

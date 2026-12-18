@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26152    Patient: Lena Lopez (fictional)
+Date of procedure: 2026-10-02
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: adenocarcinoma of the ascending colon.
+History of benign thyroid nodule.
+AJCC stage II
+ICD-10-CM: C18.2
+Electronically signed by the attending pathologist (fictional).

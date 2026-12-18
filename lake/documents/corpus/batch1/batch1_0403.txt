@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26403    Patient: Mei Baker (fictional)
+Date of procedure: 2026-08-20
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: papillary thyroid carcinoma, total thyroidectomy.
+Small lung nodules are noted on imaging.
+AJCC stage III
+ICD-10-CM: C73
+Electronically signed by the attending pathologist (fictional).

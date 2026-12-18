@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26220    Patient: Mei Moss (fictional)
+Date of procedure: 2026-11-16
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: poorly differentiated carcinoma, primary site favored to be bladder, see comment.
+Small lung nodules are noted on imaging.
+Pathologic stage group: II
+ICD-10-CM: C67.9
+Electronically signed by the attending pathologist (fictional).

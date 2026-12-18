@@ -1,0 +1,11 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26432    Patient: Ivan Park (fictional)
+Date of procedure: 2026-05-26
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: papillary thyroid carcinoma, total thyroidectomy.
+Extrathyroidal extension absent.
+Family history of breast and colon cancer.
+Comment: the differential diagnosis includes metastasis from the lung.
+AJCC stage III
+ICD-10-CM: C73
+Electronically signed by the attending pathologist (fictional).

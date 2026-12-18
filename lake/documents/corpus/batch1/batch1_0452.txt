@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26452    Patient: Gus Kim (fictional)
+Date of procedure: 2026-05-06
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: acute myeloid leukemia, bone marrow biopsy with 45 percent blasts.
+Flow cytometry confirms a clonal population.
+Family history of breast and colon cancer.
+AJCC stage 0
+ICD-10-CM: C92.0
+Electronically signed by the attending pathologist (fictional).

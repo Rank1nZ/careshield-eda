@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26339    Patient: Ivan Lopez (fictional)
+Date of procedure: 2026-04-18
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: uterine serous carcinoma, total hysterectomy specimen.
+Myometrial invasion less than half.
+History of benign thyroid nodule.
+AJCC stage II
+ICD-10-CM: C55
+Electronically signed by the attending pathologist (fictional).

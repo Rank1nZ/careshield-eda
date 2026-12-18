@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26023    Patient: Ivan Jones (fictional)
+Date of procedure: 2026-09-21
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: invasive ductal carcinoma of the right breast.
+Small lung nodules are noted on imaging.
+AJCC stage I
+ICD-10-CM: C50.2
+Electronically signed by the attending pathologist (fictional).

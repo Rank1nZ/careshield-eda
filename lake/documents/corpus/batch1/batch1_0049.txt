@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26049    Patient: Chen Gupta (fictional)
+Date of procedure: 2026-04-11
+Clinical history: screening finding.
+FINAL DIAGNOSIS: prostatic adenocarcinoma in 6 of 12 core biopsies.
+Perineural invasion present.
+Small lung nodules are noted on imaging.
+Pathologic stage group: III
+ICD-10-CM: C61
+Electronically signed by the attending pathologist (fictional).

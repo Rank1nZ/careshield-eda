@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26302    Patient: Eli Cruz (fictional)
+Date of procedure: 2026-05-26
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: clear cell renal cell carcinoma of the right kidney, radical nephrectomy.
+Renal vein not involved.
+Metastatic deposits are seen in the liver.
+Pathologic stage group: IV
+ICD-10-CM: C64.9
+Electronically signed by the attending pathologist (fictional).

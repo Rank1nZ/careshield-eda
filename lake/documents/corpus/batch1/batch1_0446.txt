@@ -1,0 +1,11 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26446    Patient: Omar Cruz (fictional)
+Date of procedure: 2026-09-10
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: chronic lymphocytic leukemia, peripheral blood and marrow.
+Flow cytometry confirms a clonal population.
+No evidence of disease in the contralateral side.
+Comment: the differential diagnosis includes metastasis from the kidney.
+Pathologic stage group: IV
+ICD-10-CM: C91.1
+Electronically signed by the attending pathologist (fictional).

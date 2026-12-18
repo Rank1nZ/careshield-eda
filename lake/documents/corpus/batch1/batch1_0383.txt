@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26383    Patient: Lena Baker (fictional)
+Date of procedure: 2026-02-20
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: pancreatic adenocarcinoma, distal pancreatectomy.
+Perineural invasion is extensive.
+Prior basal cell carcinoma of the face, excised.
+Pathologic stage group: II
+ICD-10-CM: C25.9
+Electronically signed by the attending pathologist (fictional).

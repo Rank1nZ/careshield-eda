@@ -1,0 +1,24 @@
+# Builds the database from the SQL scripts, runs the pipeline and the end-to-end tests on every push.
+name: ci
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env: { POSTGRES_PASSWORD: postgres, POSTGRES_DB: careshield }
+        ports: ["5432:5432"]
+        options: --health-cmd pg_isready --health-interval 5s --health-retries 10
+    env:
+      PGURL: postgresql://postgres:postgres@localhost:5432/careshield
+      CARESHIELD_DB_URL: postgresql+psycopg2://postgres:postgres@localhost:5432/careshield
+      PYTHONPATH: src
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get install -y postgresql-client && pip install -r requirements.txt
+      - run: bash scripts/setup_db.sh
+      - run: python -m careshield_pipeline selftest
+      - run: pytest -q

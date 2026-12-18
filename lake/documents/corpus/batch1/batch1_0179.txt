@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26179    Patient: Lena Hale (fictional)
+Date of procedure: 2026-10-07
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: malignant melanoma of the skin of the back, Breslow thickness 2.1 mm.
+Family history of breast and colon cancer.
+Comment: the differential diagnosis includes metastasis from the colon.
+Pathologic stage group: III
+ICD-10-CM: C43.6
+Electronically signed by the attending pathologist (fictional).

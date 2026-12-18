@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26408    Patient: Ana Diaz (fictional)
+Date of procedure: 2026-07-09
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: papillary thyroid carcinoma, total thyroidectomy.
+Extrathyroidal extension absent.
+Bone scan negative.
+AJCC stage I
+Electronically signed by the attending pathologist (fictional).

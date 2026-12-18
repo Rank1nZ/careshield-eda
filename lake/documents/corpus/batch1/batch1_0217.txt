@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26217    Patient: Nora Kim (fictional)
+Date of procedure: 2026-06-01
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: high-grade urothelial carcinoma of the urinary bladder.
+Two lymph nodes are involved by tumor.
+AJCC stage IV
+ICD-10-CM: C67.9
+Electronically signed by the attending pathologist (fictional).

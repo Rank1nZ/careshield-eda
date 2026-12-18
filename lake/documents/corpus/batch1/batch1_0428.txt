@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26428    Patient: Kofi Gupta (fictional)
+Date of procedure: 2026-01-22
+Clinical history: screening finding.
+FINAL DIAGNOSIS: papillary thyroid carcinoma, total thyroidectomy.
+Extrathyroidal extension absent.
+Prior basal cell carcinoma of the face, excised.
+Pathologic stage group: I
+Electronically signed by the attending pathologist (fictional).

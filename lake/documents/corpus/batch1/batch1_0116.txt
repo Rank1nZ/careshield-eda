@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26116    Patient: Kofi Jones (fictional)
+Date of procedure: 2026-04-16
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: squamous cell carcinoma of the left lower lobe bronchus.
+Visceral pleural invasion not identified.
+No evidence of disease in the contralateral side.
+Pathologic stage group: III
+ICD-10-CM: C34.3
+Electronically signed by the attending pathologist (fictional).

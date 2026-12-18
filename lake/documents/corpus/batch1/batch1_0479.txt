@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26479    Patient: Fatima Ortiz (fictional)
+Date of procedure: 2026-01-05
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: acute myeloid leukemia, bone marrow biopsy with 45 percent blasts.
+Bone scan negative.
+Comment: the differential diagnosis includes metastasis from the thyroid.
+AJCC stage II
+ICD-10-CM: C91.1
+Electronically signed by the attending pathologist (fictional).

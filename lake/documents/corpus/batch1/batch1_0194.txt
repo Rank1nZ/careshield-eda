@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26194    Patient: Ben Diaz (fictional)
+Date of procedure: 2026-04-24
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: superficial spreading melanoma of the left arm.
+Mitotic rate 3 per square millimetre.
+No evidence of disease in the contralateral side.
+AJCC stage IV
+ICD-10-CM: C43.9
+Electronically signed by the attending pathologist (fictional).

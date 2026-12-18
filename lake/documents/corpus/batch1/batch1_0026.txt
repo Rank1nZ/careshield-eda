@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26026    Patient: Omar Ortiz (fictional)
+Date of procedure: 2026-06-02
+Clinical history: screening finding.
+FINAL DIAGNOSIS: ductal carcinoma of the breast with lymphovascular invasion.
+Metastatic deposits are seen in the liver.
+Pathologic stage group: II
+ICD-10-CM: C50.9
+Electronically signed by the attending pathologist (fictional).

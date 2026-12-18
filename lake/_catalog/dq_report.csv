@@ -1,0 +1,13 @@
+check_id,asset,dimension,rule,result,status,action
+DQ-01,PLACES curated,Completeness,Every state has 2023 values for the core risk measures,"missing states: KY, PA",WARN,PA is an operating state: use the PLACES 2023 release (BRFSS 2021) for PA until BRFSS 2023 data is published
+DQ-02,PLACES curated,Completeness,Operating states covered for all core measures,4 of 5 covered; gap: PA,WARN,
+DQ-03,PLACES curated,Validity,Prevalence values between 0 and 100,0 rows out of range,PASS,
+DQ-04,PLACES curated,Consistency,Confidence interval contains the estimate,0 violations,PASS,
+DQ-05,USCS curated,Completeness,"Share of suppressed incidence counts ('~' or '+', small numbers)",8.4% of incidence rows,INFO,"Suppression protects confidentiality; values stay NULL, never imputed"
+DQ-06,USCS analytics,Completeness,"No suppressed values for the 12 covered cancer types, 2010-2023",0 NULL counts in 8568 rows,PASS,
+DQ-07,USCS analytics,Completeness,14 years per state and cancer type,"min 14, max 14 years",PASS,
+DQ-08,EPA curated,Coverage,Every state has at least one monitored county,no monitor data: DC,WARN,
+DQ-09,EPA curated,Coverage,Share of counties with an AQI monitor (operating states),"CT 89%, MA 93%, NJ 71%, NY 44%, PA 57%",INFO,State AQI is a monitored-county average; counties without monitors are not represented
+DQ-10,All analytics,Referential integrity,All state and cancer type codes exist in the reference tables,unknown states: 0; unmapped cancer sites: 0,PASS,
+DQ-11,ACS 2023 curated,Completeness,"All 50 U.S. states and Washington, D.C. have non-null population, age 65+, and median household income values for 2023.",51 of 51 geographic records present; 0 missing required values.,PASS,
+DQ-12,ACS 2023 and USCS,Consistency,ACS total population within 5% of the USCS population for 2023,max deviation 4.3% (FL); 0 states above 5%,PASS,"ACS 5-year values average 2019-2023, so fast-growing states differ most; USCS population stays the incidence denominator"

@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26035    Patient: Chen Ito (fictional)
+Date of procedure: 2026-02-21
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: invasive ductal carcinoma of the left breast.
+Estrogen receptor positive.
+Small lung nodules are noted on imaging.
+Pathologic stage group: I
+Electronically signed by the attending pathologist (fictional).

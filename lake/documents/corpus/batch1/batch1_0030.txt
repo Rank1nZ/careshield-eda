@@ -1,0 +1,11 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26030    Patient: Gus Diaz (fictional)
+Date of procedure: 2026-08-17
+Clinical history: screening finding.
+FINAL DIAGNOSIS: invasive lobular carcinoma, right breast, upper outer quadrant.
+Estrogen receptor positive.
+Prior basal cell carcinoma of the face, excised.
+Comment: the differential diagnosis includes metastasis from the thyroid.
+Pathologic stage group: I
+ICD-10-CM: C50.9
+Electronically signed by the attending pathologist (fictional).

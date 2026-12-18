@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26156    Patient: Pia Diaz (fictional)
+Date of procedure: 2026-04-23
+Clinical history: screening finding.
+FINAL DIAGNOSIS: adenocarcinoma of the ascending colon.
+Mismatch repair proteins intact.
+Small lung nodules are noted on imaging.
+Pathologic stage group: II
+ICD-10-CM: C18.2
+Electronically signed by the attending pathologist (fictional).

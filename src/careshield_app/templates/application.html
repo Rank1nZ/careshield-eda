@@ -1,0 +1,24 @@
+{% extends "base.html" %}{% block title %}Application {{ a.application_id }}{% endblock %}
+{% block content %}
+<h1>Application {{ a.application_id }} <span class="tag {{ a.application_status }}">{{ a.application_status }}</span></h1>
+<p class="sub">{{ a.customer.first_name }} {{ a.customer.last_name }} · {{ a.plan.plan_name }} plan · {{ a.quoted_monthly_premium|money }} per month
+{% if reason %} · decision: {{ reason }}{% endif %}</p>
+{% if a.policy %}
+  <div class="card">Policy <a href="{{ url_for('customer.policy', policy_number=a.policy.policy_number) }}">{{ a.policy.policy_number }}</a> has been issued.</div>
+{% elif a.application_status == 'APPROVED' %}
+  <div class="card">
+    <h2 style="margin-top:0">Your offer</h2>
+    <p>Accept the policy terms and pay the first monthly premium of <b>{{ a.quoted_monthly_premium|money }}</b>. The policy is issued as soon as the payment is confirmed.</p>
+    <form method="post" action="{{ url_for('customer.accept', application_id=a.application_id) }}" class="grid">
+      <label>Payment method<select name="payment_method"><option value="CARD">Card</option><option value="ACH">Bank transfer (ACH)</option></select></label>
+      <label class="inline"><input type="checkbox" name="simulate_failure" value="1"> Demo: simulate a declined payment</label>
+      <label class="inline"><input type="checkbox" required> I accept the policy terms</label>
+      <div><button>Accept and pay</button></div>
+    </form>
+  </div>
+{% elif a.application_status == 'UNDER_REVIEW' %}
+  <div class="card">An underwriter is reviewing your application. You will be notified of the decision.</div>
+{% elif a.application_status == 'DECLINED' %}
+  <div class="card">We are sorry: the application could not be accepted.</div>
+{% endif %}
+{% endblock %}

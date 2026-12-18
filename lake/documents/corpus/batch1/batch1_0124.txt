@@ -1,0 +1,11 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26124    Patient: June Kim (fictional)
+Date of procedure: 2026-04-27
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: adenocarcinoma of the sigmoid colon, moderately differentiated.
+Mismatch repair proteins intact.
+Two lymph nodes are involved by tumor.
+Comment: the differential diagnosis includes metastasis from the lymph node.
+Pathologic stage group: I
+ICD-10-CM: C20
+Electronically signed by the attending pathologist (fictional).

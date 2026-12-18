@@ -1,0 +1,11 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26363    Patient: Nora Moss (fictional)
+Date of procedure: 2026-02-05
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: ductal adenocarcinoma of the head of the pancreas.
+Perineural invasion is extensive.
+Two lymph nodes are involved by tumor.
+Comment: the differential diagnosis includes metastasis from the pancreas.
+Pathologic stage group: I
+ICD-10-CM: C25.9
+Electronically signed by the attending pathologist (fictional).

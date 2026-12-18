@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26093    Patient: Omar Ortiz (fictional)
+Date of procedure: 2026-04-09
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: adenocarcinoma of the left upper lobe of the lung.
+No evidence of disease in the contralateral side.
+Comment: the differential diagnosis includes metastasis from the kidney.
+Pathologic stage group: 0
+ICD-10-CM: C34.3
+Electronically signed by the attending pathologist (fictional).

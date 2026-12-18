@@ -1,0 +1,20 @@
+sequenceDiagram
+    autonumber
+    actor C as Customer
+    participant W as Flask app (claims view)
+    participant S as ClaimsService
+    participant L as Data lake (documents/)
+    participant D as Document module (M4 champion)
+    participant DB as PostgreSQL (ORM session)
+    C->>W: POST /claim/new (policy, e-mail, date, report)
+    W->>S: file_claim(...)
+    S->>DB: SELECT policy, insured party (lower(email) index)
+    S->>DB: SELECT next_claim_number()
+    S->>L: save report file
+    S->>D: register_file(): text, rules, predict type + confidence
+    D->>DB: INSERT document (extracted JSONB)
+    S->>DB: SELECT least busy adjuster (partial queue index)
+    S->>DB: INSERT claim (triage_priority), claim_document, claim_status_history
+    DB-->>DB: trigger: claim_status kept in sync
+    W->>DB: COMMIT (one transaction)
+    W-->>C: redirect /claim/CL-... (reading, status, history)

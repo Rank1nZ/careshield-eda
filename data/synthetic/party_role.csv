@@ -1,0 +1,4 @@
+party_role_code,description
+OWNER,Holds the contract and may change it
+PAYER,Pays the premiums
+INSURED,Person whose cancer diagnosis triggers a benefit

@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26136    Patient: Eli Moss (fictional)
+Date of procedure: 2026-11-26
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: rectal adenocarcinoma invading the muscularis propria.
+Prior basal cell carcinoma of the face, excised.
+Comment: the differential diagnosis includes metastasis from the bone marrow.
+AJCC stage II
+ICD-10-CM: C20
+Electronically signed by the attending pathologist (fictional).

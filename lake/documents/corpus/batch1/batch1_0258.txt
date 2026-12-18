@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26258    Patient: Gus Baker (fictional)
+Date of procedure: 2026-02-25
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: follicular lymphoma, grade 2, cervical lymph node.
+Bone scan negative.
+Pathologic stage group: I
+ICD-10-CM: C83.3
+Electronically signed by the attending pathologist (fictional).

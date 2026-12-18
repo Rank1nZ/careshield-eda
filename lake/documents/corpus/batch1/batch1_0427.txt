@@ -1,0 +1,8 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26427    Patient: Kofi Baker (fictional)
+Date of procedure: 2026-05-18
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: papillary thyroid carcinoma, total thyroidectomy.
+Metastatic deposits are seen in the liver.
+AJCC stage I
+Electronically signed by the attending pathologist (fictional).

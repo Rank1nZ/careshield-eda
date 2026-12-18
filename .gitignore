@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+lake/documents/inbox/
+lake/documents/reports/
+lake/documents/applications/
+models/
+.DS_Store

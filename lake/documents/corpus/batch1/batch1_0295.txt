@@ -1,0 +1,8 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26295    Patient: Ivan Cruz (fictional)
+Date of procedure: 2026-02-27
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: poorly differentiated carcinoma, primary site favored to be kidney, see comment.
+Two lymph nodes are involved by tumor.
+Pathologic stage group: I
+Electronically signed by the attending pathologist (fictional).

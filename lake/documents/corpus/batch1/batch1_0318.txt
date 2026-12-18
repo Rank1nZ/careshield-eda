@@ -1,0 +1,11 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26318    Patient: Pia Moss (fictional)
+Date of procedure: 2026-01-05
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: papillary renal cell carcinoma, partial nephrectomy.
+Renal vein not involved.
+History of benign thyroid nodule.
+Comment: the differential diagnosis includes metastasis from the prostate.
+Pathologic stage group: III
+ICD-10-CM: C64.1
+Electronically signed by the attending pathologist (fictional).

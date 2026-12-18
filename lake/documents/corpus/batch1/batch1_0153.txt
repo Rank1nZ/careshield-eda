@@ -1,0 +1,8 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26153    Patient: Fatima Gupta (fictional)
+Date of procedure: 2026-10-06
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: adenocarcinoma of the sigmoid colon, moderately differentiated.
+Family history of breast and colon cancer.
+Pathologic stage group: III
+Electronically signed by the attending pathologist (fictional).

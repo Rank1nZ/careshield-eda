@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26422    Patient: Ana Abbott (fictional)
+Date of procedure: 2026-06-06
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: papillary thyroid carcinoma, total thyroidectomy.
+Extrathyroidal extension absent.
+Prior basal cell carcinoma of the face, excised.
+Pathologic stage group: I
+ICD-10-CM: C73
+Electronically signed by the attending pathologist (fictional).

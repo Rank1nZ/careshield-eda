@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26234    Patient: Omar Gupta (fictional)
+Date of procedure: 2026-11-10
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: high-grade urothelial carcinoma of the urinary bladder.
+Bone scan negative.
+Pathologic stage group: III
+ICD-10-CM: C67.2
+Electronically signed by the attending pathologist (fictional).

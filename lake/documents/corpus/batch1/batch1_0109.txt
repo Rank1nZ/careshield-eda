@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26109    Patient: Hana Novak (fictional)
+Date of procedure: 2026-03-10
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: squamous cell carcinoma of the right lower lobe bronchus.
+History of benign thyroid nodule.
+Pathologic stage group: IV
+ICD-10-CM: C34.1
+Electronically signed by the attending pathologist (fictional).

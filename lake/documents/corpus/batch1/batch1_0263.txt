@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26263    Patient: Gus Diaz (fictional)
+Date of procedure: 2026-10-04
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: poorly differentiated carcinoma, primary site favored to be lymph node, see comment.
+Tumor cells are positive for CD20.
+Family history of breast and colon cancer.
+AJCC stage I
+ICD-10-CM: C83.3
+Electronically signed by the attending pathologist (fictional).

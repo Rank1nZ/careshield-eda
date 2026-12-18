@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26424    Patient: Eli Lopez (fictional)
+Date of procedure: 2026-03-28
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: follicular carcinoma of the thyroid gland.
+Extrathyroidal extension absent.
+Metastatic deposits are seen in the liver.
+AJCC stage III
+ICD-10-CM: C73
+Electronically signed by the attending pathologist (fictional).

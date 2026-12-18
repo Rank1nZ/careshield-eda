@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26454    Patient: Gus Ito (fictional)
+Date of procedure: 2026-08-09
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: chronic lymphocytic leukemia, peripheral blood and marrow.
+Flow cytometry confirms a clonal population.
+Bone scan negative.
+Pathologic stage group: IV
+ICD-10-CM: C91.1
+Electronically signed by the attending pathologist (fictional).

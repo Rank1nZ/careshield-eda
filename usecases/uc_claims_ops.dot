@@ -1,0 +1,28 @@
+digraph U {
+graph [splines=true pad=0.3 fontname="Helvetica" outputorder=nodesfirst];
+node [fontname="Helvetica" color="#333333"]; edge [color="#333333" arrowsize=0.7 fontname="Helvetica" fontsize=10];
+"sys" [shape=box style=rounded width=6.6 height=7.6 fixedsize=true pos="338,259!" color="#777777" label="CareShield claims and operations" labelloc=t fontsize=13];
+"cust" [shape=none image="actor.png" imagescale=true width=0.45 height=0.8 fixedsize=true labelloc=b label="" pos="22,425!"]; "cust_l" [shape=plaintext label="Customer" fontsize=12 pos="22,380!"];
+"adj" [shape=none image="actor.png" imagescale=true width=0.45 height=0.8 fixedsize=true labelloc=b label="" pos="22,187!"]; "adj_l" [shape=plaintext label="Claims adjuster" fontsize=12 pos="22,143!"];
+"model" [shape=none image="actor.png" imagescale=true width=0.45 height=0.8 fixedsize=true labelloc=b label="" pos="662,403!"]; "model_l" [shape=plaintext label="Document model\n(system)" fontsize=12 pos="662,359!"];
+"sched" [shape=none image="actor.png" imagescale=true width=0.45 height=0.8 fixedsize=true labelloc=b label="" pos="662,230!"]; "sched_l" [shape=plaintext label="Scheduler /\nfile watcher" fontsize=12 pos="662,186!"];
+"ana" [shape=none image="actor.png" imagescale=true width=0.45 height=0.8 fixedsize=true labelloc=b label="" pos="662,65!"]; "ana_l" [shape=plaintext label="Actuary /\nmanager" fontsize=12 pos="662,20!"];
+"u11" [shape=ellipse width=2.5 height=0.62 fixedsize=true label="UC11 File a claim" fontsize=11 pos="216,454!"];
+"u12" [shape=ellipse width=2.5 height=0.62 fixedsize=true label="UC12 Read pathology report" fontsize=11 pos="454,403!"];
+"u13" [shape=ellipse width=2.5 height=0.62 fixedsize=true label="UC13 Track claim" fontsize=11 pos="216,356!"];
+"u14" [shape=ellipse width=2.5 height=0.62 fixedsize=true label="UC14 Review claim" fontsize=11 pos="216,238!"];
+"u15" [shape=ellipse width=2.7 height=0.62 fixedsize=true label="UC15 Confirm cancer type\nand stage (label)" fontsize=11 pos="216,148!"];
+"u16" [shape=ellipse width=2.5 height=0.62 fixedsize=true label="UC16 Run data pipeline" fontsize=11 pos="454,259!"];
+"u17" [shape=ellipse width=2.5 height=0.62 fixedsize=true label="UC17 Re-train and\npromote model" fontsize=11 pos="454,158!"];
+"u18" [shape=ellipse width=2.5 height=0.62 fixedsize=true label="UC18 View dashboard" fontsize=11 pos="338,43!"];
+"cust" -> "u11" [arrowhead=none];
+"cust" -> "u13" [arrowhead=none];
+"adj" -> "u14" [arrowhead=none];
+"model" -> "u12" [arrowhead=none];
+"sched" -> "u16" [arrowhead=none];
+"ana" -> "u18" [arrowhead=none];
+"u11" -> "u12" [style=dashed arrowhead=open xlabel="«include»"];
+"u14" -> "u15" [style=dashed arrowhead=open xlabel="«include»"];
+"u17" -> "u16" [style=dashed arrowhead=open xlabel="«extend»"];
+"u16" -> "u12" [style=dashed arrowhead=open xlabel="«include»"];
+}

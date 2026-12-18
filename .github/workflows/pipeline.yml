@@ -1,0 +1,18 @@
+# Scheduled run of the data pipeline against the cloud database (Supabase): detects changed lake
+# files and new documents, re-trains when needed and writes the results back. No manual step.
+name: scheduled-pipeline
+on:
+  schedule: [{ cron: "17 6 * * *" }]     # every day 06:17 UTC
+  workflow_dispatch: {}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    env:
+      CARESHIELD_DB_URL: ${{ secrets.SUPABASE_SQLALCHEMY_URL }}
+      PYTHONPATH: src
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - run: python -m careshield_pipeline run --trigger SCHEDULE

@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26048    Patient: Pia Ford (fictional)
+Date of procedure: 2026-05-17
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: prostatic adenocarcinoma in 6 of 12 core biopsies.
+History of benign thyroid nodule.
+Comment: the differential diagnosis includes metastasis from the pancreas.
+AJCC stage I
+ICD-10-CM: C61
+Electronically signed by the attending pathologist (fictional).

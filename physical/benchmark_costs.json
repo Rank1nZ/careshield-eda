@@ -1,0 +1,57 @@
+{
+ "refresh_ms": {
+  "mv_claims_vs_incidence": 46.275,
+  "mv_state_risk_profile": 6.668,
+  "mv_premium_monthly": 2747.027
+ },
+ "sizes": {
+  "customer": {
+   "perf_logical": 20054016,
+   "perf_physical": 28123136
+  },
+  "invoice_pkey": {
+   "perf_logical": 46710784,
+   "perf_physical": 36036608
+  },
+  "invoice": {
+   "perf_logical": 199327744,
+   "perf_physical": 180035584
+  },
+  "payment": {
+   "perf_logical": 175505408,
+   "perf_physical": 178954240
+  },
+  "claim": {
+   "perf_logical": 3702784,
+   "perf_physical": 3784704
+  },
+  "ix_invoice_status_due": {
+   "perf_logical": 7847936
+  },
+  "mv_claims_vs_incidence": {
+   "perf_physical": 188416
+  },
+  "mv_state_risk_profile": {
+   "perf_physical": 65536
+  },
+  "ix_claim_open_queue": {
+   "perf_physical": 81920
+  },
+  "ux_customer_email_ci": {
+   "perf_physical": 5160960
+  },
+  "ix_customer_name_trgm": {
+   "perf_physical": 3072000
+  },
+  "ix_invoice_unpaid": {
+   "perf_physical": 393216
+  },
+  "mv_premium_monthly": {
+   "perf_physical": 139264
+  }
+ },
+ "database_bytes": {
+  "perf_logical": 648887319,
+  "perf_physical": 654834711
+ }
+}

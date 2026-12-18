@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26285    Patient: Gus Cruz (fictional)
+Date of procedure: 2026-06-20
+Clinical history: screening finding.
+FINAL DIAGNOSIS: papillary renal cell carcinoma, partial nephrectomy.
+Renal vein not involved.
+Bone scan negative.
+AJCC stage III
+ICD-10-CM: C64.9
+Electronically signed by the attending pathologist (fictional).

@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26050    Patient: Ana Ortiz (fictional)
+Date of procedure: 2026-11-28
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: prostatic adenocarcinoma in 6 of 12 core biopsies.
+Perineural invasion present.
+Bone scan negative.
+AJCC stage II
+ICD-10-CM: C61
+Electronically signed by the attending pathologist (fictional).

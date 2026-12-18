@@ -1,0 +1,11 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26002    Patient: June Cruz (fictional)
+Date of procedure: 2026-08-09
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: invasive ductal carcinoma of the right breast.
+HER2 by IHC 1+.
+No evidence of disease in the contralateral side.
+Comment: the differential diagnosis includes metastasis from the prostate.
+Pathologic stage group: I
+ICD-10-CM: C50.9
+Electronically signed by the attending pathologist (fictional).

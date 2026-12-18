@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26423    Patient: Fatima Jones (fictional)
+Date of procedure: 2026-11-04
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: follicular carcinoma of the thyroid gland.
+Extrathyroidal extension absent.
+Bone scan negative.
+AJCC stage IV
+ICD-10-CM: C73
+Electronically signed by the attending pathologist (fictional).

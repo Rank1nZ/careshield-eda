@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26359    Patient: Eli Ford (fictional)
+Date of procedure: 2026-04-25
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: uterine serous carcinoma, total hysterectomy specimen.
+Family history of breast and colon cancer.
+AJCC stage III
+ICD-10-CM: C55
+Electronically signed by the attending pathologist (fictional).

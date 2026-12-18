@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26173    Patient: Chen Kim (fictional)
+Date of procedure: 2026-01-07
+Clinical history: screening finding.
+FINAL DIAGNOSIS: poorly differentiated carcinoma, primary site favored to be skin, see comment.
+Mitotic rate 3 per square millimetre.
+Family history of breast and colon cancer.
+AJCC stage II
+ICD-10-CM: C43.9
+Electronically signed by the attending pathologist (fictional).

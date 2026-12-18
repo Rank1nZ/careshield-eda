@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26167    Patient: Lena Jones (fictional)
+Date of procedure: 2026-10-05
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: malignant melanoma of the skin of the back, Breslow thickness 2.1 mm.
+Prior basal cell carcinoma of the face, excised.
+AJCC stage I
+ICD-10-CM: C43.9
+Electronically signed by the attending pathologist (fictional).

@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26384    Patient: Fatima Abbott (fictional)
+Date of procedure: 2026-06-02
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: pancreatic adenocarcinoma, distal pancreatectomy.
+Perineural invasion is extensive.
+Small lung nodules are noted on imaging.
+AJCC stage I
+ICD-10-CM: C25.0
+Electronically signed by the attending pathologist (fictional).

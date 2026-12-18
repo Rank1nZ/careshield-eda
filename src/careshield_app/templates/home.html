@@ -1,0 +1,13 @@
+{% extends "base.html" %}{% block title %}Home{% endblock %}
+{% block content %}
+<h1>Supplemental cancer insurance</h1>
+<p class="sub">Lump-sum and hospital-indemnity cover in Connecticut, Massachusetts, New Jersey, New York and Pennsylvania.</p>
+<div class="kpis">
+  <div class="card"><h2 style="margin-top:0">Customers</h2><p>Get a quote in one minute, apply online and receive your policy after the first payment.</p>
+    <a class="btn" href="{{ url_for('customer.quote') }}">Get a quote</a></div>
+  <div class="card"><h2 style="margin-top:0">Claims</h2><p>Upload the pathology report; the claim is read automatically and routed to an adjuster.</p>
+    <a class="btn" href="{{ url_for('customer.new_claim') }}">File a claim</a></div>
+  <div class="card"><h2 style="margin-top:0">Staff and operations</h2><p>Work queues, model registry, data pipeline runs and the business dashboard.</p>
+    <a class="btn" href="{{ url_for('ops.dashboard') }}">Open operations</a></div>
+</div>
+{% endblock %}

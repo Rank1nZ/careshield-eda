@@ -1,0 +1,11 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26315    Patient: Gus Abbott (fictional)
+Date of procedure: 2026-03-02
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: poorly differentiated carcinoma, primary site favored to be kidney, see comment.
+Renal vein not involved.
+Small lung nodules are noted on imaging.
+Comment: the differential diagnosis includes metastasis from the breast.
+Pathologic stage group: IV
+ICD-10-CM: C64.1
+Electronically signed by the attending pathologist (fictional).

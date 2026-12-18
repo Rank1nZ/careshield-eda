@@ -1,0 +1,511 @@
+[
+  {
+    "data_asset_id": 1,
+    "asset_name": "PLACES county data, 2024 release (raw)",
+    "source_org": "CDC",
+    "source_url": "https://data.cdc.gov/api/v3/views/swc5-untb/export.csv?accessType=DOWNLOAD",
+    "lake_zone": "raw",
+    "storage_uri": "supabase://careshield-data-lake/raw/cdc_places/2024_release/places_county_2024.csv",
+    "file_format": "csv",
+    "geographic_level": "county",
+    "period_start_year": 2022,
+    "period_end_year": 2023,
+    "refresh_frequency": "annual",
+    "license": "Public domain (U.S. Government)",
+    "schema_json": "",
+    "row_count": 229298,
+    "sha256": "1fdb53e64ad99414977e5acfe828bdb7f4fbf7783dec87a9abb38b0a96efebbb",
+    "derived_from_id": "",
+    "ingested_at": "2026-11-18 17:00:00",
+    "data_steward": "Data engineering"
+  },
+  {
+    "data_asset_id": 2,
+    "asset_name": "U.S. Cancer Statistics ASCII files 1999-2023 (raw)",
+    "source_org": "CDC / NCI",
+    "source_url": "https://www.cdc.gov/cancer/uscs/USCS-1999-2023-ASCII.zip",
+    "lake_zone": "raw",
+    "storage_uri": "supabase://careshield-data-lake/raw/cdc_uscs/1999_2023/USCS-1999-2023-ASCII.zip",
+    "file_format": "zip",
+    "geographic_level": "state",
+    "period_start_year": 1999,
+    "period_end_year": 2023,
+    "refresh_frequency": "annual",
+    "license": "Public domain (U.S. Government)",
+    "schema_json": "",
+    "row_count": "",
+    "sha256": "291765c997e59cddc7bc9bdd5852ea18f52696a58e2c212f5eb6b72c680b6df7",
+    "derived_from_id": "",
+    "ingested_at": "2026-11-18 17:00:00",
+    "data_steward": "Data engineering"
+  },
+  {
+    "data_asset_id": 3,
+    "asset_name": "EPA annual AQI by county 2023 (raw)",
+    "source_org": "U.S. EPA",
+    "source_url": "https://aqs.epa.gov/aqsweb/airdata/annual_aqi_by_county_2023.zip",
+    "lake_zone": "raw",
+    "storage_uri": "supabase://careshield-data-lake/raw/epa_airdata/2023/annual_aqi_by_county_2023.zip",
+    "file_format": "zip",
+    "geographic_level": "county",
+    "period_start_year": 2023,
+    "period_end_year": 2023,
+    "refresh_frequency": "annual",
+    "license": "Public domain (U.S. Government)",
+    "schema_json": "",
+    "row_count": "",
+    "sha256": "63507c051ebdb62907129eeaccc8a3e9fbcba60c336a7598cf164ae916b4c221",
+    "derived_from_id": "",
+    "ingested_at": "2026-11-18 17:00:00",
+    "data_steward": "Data engineering"
+  },
+  {
+    "data_asset_id": 4,
+    "asset_name": "ACS 2023 5-Year state population and income, tables B01001 and B19013 (raw)",
+    "source_org": "U.S. Census Bureau",
+    "source_url": "https://data.census.gov (ACS 5-Year 2019-2023, tables B01001 and B19013)",
+    "lake_zone": "raw",
+    "storage_uri": "supabase://careshield-data-lake/raw/census_acs/2023/acs_2023_state_population_socioeconomic.csv",
+    "file_format": "csv",
+    "geographic_level": "state",
+    "period_start_year": 2023,
+    "period_end_year": 2023,
+    "refresh_frequency": "annual",
+    "license": "Public domain (U.S. Government)",
+    "schema_json": "",
+    "row_count": 51,
+    "sha256": "0b4755d0d5d216193d750127562f5b9c951d390295ba4eb053187f2562068537",
+    "derived_from_id": "",
+    "ingested_at": "2026-11-18 17:00:00",
+    "data_steward": "Data engineering"
+  },
+  {
+    "data_asset_id": 5,
+    "asset_name": "PLACES county crude prevalence (curated)",
+    "source_org": "CDC",
+    "source_url": null,
+    "lake_zone": "curated",
+    "storage_uri": "supabase://careshield-data-lake/curated/cdc_places/places_county_crude_prevalence.csv.gz",
+    "file_format": "csv",
+    "geographic_level": "county",
+    "period_start_year": 2022,
+    "period_end_year": 2023,
+    "refresh_frequency": "annual",
+    "license": "Public domain (U.S. Government)",
+    "schema_json": {
+      "columns": [
+        {
+          "name": "data_year",
+          "type": "int64"
+        },
+        {
+          "name": "state_code",
+          "type": "str"
+        },
+        {
+          "name": "county_fips",
+          "type": "str"
+        },
+        {
+          "name": "county_name",
+          "type": "str"
+        },
+        {
+          "name": "category",
+          "type": "str"
+        },
+        {
+          "name": "measure_code",
+          "type": "str"
+        },
+        {
+          "name": "measure_name",
+          "type": "str"
+        },
+        {
+          "name": "value_pct",
+          "type": "float64"
+        },
+        {
+          "name": "low_ci",
+          "type": "float64"
+        },
+        {
+          "name": "high_ci",
+          "type": "float64"
+        },
+        {
+          "name": "adult_population",
+          "type": "Int64"
+        },
+        {
+          "name": "total_population",
+          "type": "Int64"
+        }
+      ]
+    },
+    "row_count": 114609,
+    "sha256": "ae48a57925d9a1fc5499c06cd88cacb28931c9611cf760bcada139fd90383ab9",
+    "derived_from_id": 1,
+    "ingested_at": "2026-11-18 17:00:00",
+    "data_steward": "Data engineering"
+  },
+  {
+    "data_asset_id": 6,
+    "asset_name": "USCS state incidence and mortality by site, sex and year (curated)",
+    "source_org": "CDC / NCI",
+    "source_url": null,
+    "lake_zone": "curated",
+    "storage_uri": "supabase://careshield-data-lake/curated/cdc_uscs/uscs_state_by_site_year.csv.gz",
+    "file_format": "csv",
+    "geographic_level": "state",
+    "period_start_year": 1999,
+    "period_end_year": 2023,
+    "refresh_frequency": "annual",
+    "license": "Public domain (U.S. Government)",
+    "schema_json": {
+      "columns": [
+        {
+          "name": "state_code",
+          "type": "str"
+        },
+        {
+          "name": "data_year",
+          "type": "int64"
+        },
+        {
+          "name": "event_type",
+          "type": "str"
+        },
+        {
+          "name": "sex",
+          "type": "str"
+        },
+        {
+          "name": "site",
+          "type": "str"
+        },
+        {
+          "name": "case_count",
+          "type": "Int64"
+        },
+        {
+          "name": "age_adjusted_rate",
+          "type": "float64"
+        },
+        {
+          "name": "rate_ci_lower",
+          "type": "float64"
+        },
+        {
+          "name": "rate_ci_upper",
+          "type": "float64"
+        },
+        {
+          "name": "population",
+          "type": "Int64"
+        }
+      ]
+    },
+    "row_count": 185400,
+    "sha256": "1f95a5575f6ba112d232bfe80ae7a26b24ed6d0226ffd3b641d32570792173f2",
+    "derived_from_id": 2,
+    "ingested_at": "2026-11-18 17:00:00",
+    "data_steward": "Data engineering"
+  },
+  {
+    "data_asset_id": 7,
+    "asset_name": "EPA county AQI 2023 (curated)",
+    "source_org": "U.S. EPA",
+    "source_url": null,
+    "lake_zone": "curated",
+    "storage_uri": "supabase://careshield-data-lake/curated/epa_airdata/county_aqi_2023.csv",
+    "file_format": "csv",
+    "geographic_level": "county",
+    "period_start_year": 2023,
+    "period_end_year": 2023,
+    "refresh_frequency": "annual",
+    "license": "Public domain (U.S. Government)",
+    "schema_json": {
+      "columns": [
+        {
+          "name": "state_code",
+          "type": "str"
+        },
+        {
+          "name": "state",
+          "type": "str"
+        },
+        {
+          "name": "county",
+          "type": "str"
+        },
+        {
+          "name": "year",
+          "type": "int64"
+        },
+        {
+          "name": "days_with_aqi",
+          "type": "int64"
+        },
+        {
+          "name": "good_days",
+          "type": "int64"
+        },
+        {
+          "name": "moderate_days",
+          "type": "int64"
+        },
+        {
+          "name": "unhealthy_for_sensitive_groups_days",
+          "type": "int64"
+        },
+        {
+          "name": "unhealthy_days",
+          "type": "int64"
+        },
+        {
+          "name": "very_unhealthy_days",
+          "type": "int64"
+        },
+        {
+          "name": "hazardous_days",
+          "type": "int64"
+        },
+        {
+          "name": "max_aqi",
+          "type": "int64"
+        },
+        {
+          "name": "90th_percentile_aqi",
+          "type": "int64"
+        },
+        {
+          "name": "median_aqi",
+          "type": "int64"
+        },
+        {
+          "name": "days_co",
+          "type": "int64"
+        },
+        {
+          "name": "days_no2",
+          "type": "int64"
+        },
+        {
+          "name": "days_ozone",
+          "type": "int64"
+        },
+        {
+          "name": "days_pm25",
+          "type": "int64"
+        },
+        {
+          "name": "days_pm10",
+          "type": "int64"
+        }
+      ]
+    },
+    "row_count": 982,
+    "sha256": "461553ae58881d34a33cd2589dd1f22e37307ed2997ef1b49278478054ed3be7",
+    "derived_from_id": 3,
+    "ingested_at": "2026-11-18 17:00:00",
+    "data_steward": "Data engineering"
+  },
+  {
+    "data_asset_id": 8,
+    "asset_name": "ACS 2023 state population and income (curated)",
+    "source_org": "U.S. Census Bureau",
+    "source_url": null,
+    "lake_zone": "curated",
+    "storage_uri": "supabase://careshield-data-lake/curated/census_acs/acs_state_2023.csv",
+    "file_format": "csv",
+    "geographic_level": "state",
+    "period_start_year": 2023,
+    "period_end_year": 2023,
+    "refresh_frequency": "annual",
+    "license": "Public domain (U.S. Government)",
+    "schema_json": {
+      "columns": [
+        {
+          "name": "state_code",
+          "type": "str"
+        },
+        {
+          "name": "state_fips",
+          "type": "str"
+        },
+        {
+          "name": "state_name",
+          "type": "str"
+        },
+        {
+          "name": "data_year",
+          "type": "int64"
+        },
+        {
+          "name": "total_population",
+          "type": "int64"
+        },
+        {
+          "name": "population_65_plus",
+          "type": "int64"
+        },
+        {
+          "name": "pct_65_plus",
+          "type": "float64"
+        },
+        {
+          "name": "median_household_income",
+          "type": "int64"
+        },
+        {
+          "name": "median_household_income_moe",
+          "type": "int64"
+        },
+        {
+          "name": "acs_vintage",
+          "type": "str"
+        }
+      ]
+    },
+    "row_count": 51,
+    "sha256": "027530a2b79b2334ef2e119f5f82a1e5cd02e59b21c351cd78d725573791b9f3",
+    "derived_from_id": 4,
+    "ingested_at": "2026-11-18 17:00:00",
+    "data_steward": "Data engineering"
+  },
+  {
+    "data_asset_id": 9,
+    "asset_name": "Cancer incidence by state, cancer type and year (ODS load)",
+    "source_org": "CareShield",
+    "source_url": null,
+    "lake_zone": "analytics",
+    "storage_uri": "supabase://careshield-data-lake/analytics/ods_load/cancer_incidence_stat.csv",
+    "file_format": "csv",
+    "geographic_level": "state",
+    "period_start_year": 2010,
+    "period_end_year": 2023,
+    "refresh_frequency": "annual",
+    "license": "Derived from public data",
+    "schema_json": {
+      "columns": [
+        {
+          "name": "state_code",
+          "type": "str"
+        },
+        {
+          "name": "cancer_type_code",
+          "type": "str"
+        },
+        {
+          "name": "data_year",
+          "type": "int64"
+        },
+        {
+          "name": "incidence_count",
+          "type": "Int64"
+        },
+        {
+          "name": "age_adjusted_rate",
+          "type": "float64"
+        }
+      ]
+    },
+    "row_count": 8568,
+    "sha256": "f0cde4f766ce972c44af3c71234f08baa3410efbe90c1b04019658f8793053a4",
+    "derived_from_id": 6,
+    "ingested_at": "2026-11-18 17:00:00",
+    "data_steward": "Data engineering"
+  },
+  {
+    "data_asset_id": 10,
+    "asset_name": "State population and socio-economic profile (ODS load)",
+    "source_org": "CareShield",
+    "source_url": null,
+    "lake_zone": "analytics",
+    "storage_uri": "supabase://careshield-data-lake/analytics/ods_load/state_population.csv",
+    "file_format": "csv",
+    "geographic_level": "state",
+    "period_start_year": 2010,
+    "period_end_year": 2023,
+    "refresh_frequency": "annual",
+    "license": "Derived from public data",
+    "schema_json": {
+      "columns": [
+        {
+          "name": "state_code",
+          "type": "str"
+        },
+        {
+          "name": "data_year",
+          "type": "int64"
+        },
+        {
+          "name": "population",
+          "type": "Int64"
+        },
+        {
+          "name": "population_65_plus",
+          "type": "Int64"
+        },
+        {
+          "name": "pct_65_plus",
+          "type": "object"
+        },
+        {
+          "name": "median_household_income",
+          "type": "Int64"
+        }
+      ]
+    },
+    "row_count": 714,
+    "sha256": "8f00ca7f941da0037d0f7c298e0253494b49725025ddff8c2eab7d3d3227414d",
+    "derived_from_id": 6,
+    "ingested_at": "2026-11-18 17:00:00",
+    "data_steward": "Data engineering"
+  },
+  {
+    "data_asset_id": 11,
+    "asset_name": "Chronic-disease risk factors by state and year (ODS load)",
+    "source_org": "CareShield",
+    "source_url": null,
+    "lake_zone": "analytics",
+    "storage_uri": "supabase://careshield-data-lake/analytics/ods_load/state_risk_factor.csv",
+    "file_format": "csv",
+    "geographic_level": "state",
+    "period_start_year": 2022,
+    "period_end_year": 2023,
+    "refresh_frequency": "annual",
+    "license": "Derived from public data",
+    "schema_json": {
+      "columns": [
+        {
+          "name": "state_code",
+          "type": "str"
+        },
+        {
+          "name": "data_year",
+          "type": "int64"
+        },
+        {
+          "name": "measure_code",
+          "type": "str"
+        },
+        {
+          "name": "measure_value",
+          "type": "Float64"
+        },
+        {
+          "name": "county_count",
+          "type": "Int64"
+        }
+      ]
+    },
+    "row_count": 730,
+    "sha256": "49186fb06be52972fd938cced7f033b6fa53af926a687a32e022500e43ef88b7",
+    "derived_from_id": 5,
+    "ingested_at": "2026-11-18 17:00:00",
+    "data_steward": "Data engineering"
+  }
+]

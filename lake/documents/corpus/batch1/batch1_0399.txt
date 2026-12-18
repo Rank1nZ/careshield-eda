@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26399    Patient: Ana Novak (fictional)
+Date of procedure: 2026-09-22
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: ductal adenocarcinoma of the head of the pancreas.
+Perineural invasion is extensive.
+Small lung nodules are noted on imaging.
+Pathologic stage group: I
+ICD-10-CM: C25.9
+Electronically signed by the attending pathologist (fictional).

@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26180    Patient: Gus Cruz (fictional)
+Date of procedure: 2026-10-08
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: poorly differentiated carcinoma, primary site favored to be skin, see comment.
+Small lung nodules are noted on imaging.
+Comment: the differential diagnosis includes metastasis from the thyroid.
+AJCC stage III
+ICD-10-CM: C43.5
+Electronically signed by the attending pathologist (fictional).

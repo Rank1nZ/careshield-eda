@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26144    Patient: Lena Ito (fictional)
+Date of procedure: 2026-06-14
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: adenocarcinoma of the ascending colon.
+Mismatch repair proteins intact.
+Small lung nodules are noted on imaging.
+Pathologic stage group: II
+Electronically signed by the attending pathologist (fictional).

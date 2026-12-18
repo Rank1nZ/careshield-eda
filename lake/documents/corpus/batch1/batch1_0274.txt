@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26274    Patient: Mei Diaz (fictional)
+Date of procedure: 2026-04-01
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: poorly differentiated carcinoma, primary site favored to be lymph node, see comment.
+Tumor cells are positive for CD20.
+Bone scan negative.
+AJCC stage III
+ICD-10-CM: C83.3
+Electronically signed by the attending pathologist (fictional).

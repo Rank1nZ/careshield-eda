@@ -1,0 +1,11 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26354    Patient: Kofi Kim (fictional)
+Date of procedure: 2026-06-18
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: uterine serous carcinoma, total hysterectomy specimen.
+Myometrial invasion less than half.
+Metastatic deposits are seen in the liver.
+Comment: the differential diagnosis includes metastasis from the skin.
+AJCC stage III
+ICD-10-CM: C55
+Electronically signed by the attending pathologist (fictional).

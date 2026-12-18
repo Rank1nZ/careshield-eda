@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26141    Patient: June Park (fictional)
+Date of procedure: 2026-03-26
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: poorly differentiated carcinoma, primary site favored to be colon, see comment.
+Mismatch repair proteins intact.
+No evidence of disease in the contralateral side.
+Pathologic stage group: IV
+Electronically signed by the attending pathologist (fictional).

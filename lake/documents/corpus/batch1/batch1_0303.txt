@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26303    Patient: Pia Ito (fictional)
+Date of procedure: 2026-06-19
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: clear cell renal cell carcinoma of the right kidney, radical nephrectomy.
+Renal vein not involved.
+Small lung nodules are noted on imaging.
+AJCC stage II
+Electronically signed by the attending pathologist (fictional).

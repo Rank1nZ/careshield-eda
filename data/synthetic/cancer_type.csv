@@ -1,0 +1,13 @@
+cancer_type_code,cancer_type_name,cancer_site_group,icd10_range,uscs_site_label
+BRST,Female breast cancer,Breast,C50,Female Breast
+PROS,Prostate cancer,Male genital,C61,Prostate
+LUNG,Lung and bronchus cancer,Respiratory,C34,Lung and Bronchus
+CRC,Colorectal cancer,Digestive,"C18-C20, C26.0",Colon and Rectum
+MELA,Melanoma of the skin,Skin,C43,Melanomas of the Skin
+BLAD,Urinary bladder cancer,Urinary,C67,Urinary Bladder
+NHL,Non-Hodgkin lymphoma,Lymphoma,"C82-C86, C96.3",Non-Hodgkin Lymphoma
+KIDN,Kidney and renal pelvis cancer,Urinary,C64-C65,Kidney and Renal Pelvis
+UTER,Uterine cancer,Female genital,C54-C55,"Corpus and Uterus, NOS"
+PANC,Pancreatic cancer,Digestive,C25,Pancreas
+THYR,Thyroid cancer,Endocrine,C73,Thyroid
+LEUK,Leukemia,Leukemia,C91-C95,Leukemias

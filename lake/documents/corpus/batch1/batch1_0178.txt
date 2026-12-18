@@ -1,0 +1,11 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26178    Patient: Chen Cruz (fictional)
+Date of procedure: 2026-11-07
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: superficial spreading melanoma of the right arm.
+Mitotic rate 3 per square millimetre.
+No evidence of disease in the contralateral side.
+Comment: the differential diagnosis includes metastasis from the uterus.
+AJCC stage I
+ICD-10-CM: C43.5
+Electronically signed by the attending pathologist (fictional).

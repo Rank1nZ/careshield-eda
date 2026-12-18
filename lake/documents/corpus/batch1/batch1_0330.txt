@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26330    Patient: Eli Baker (fictional)
+Date of procedure: 2026-03-06
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: endometrioid adenocarcinoma of the endometrium, FIGO grade 1.
+Myometrial invasion less than half.
+History of benign thyroid nodule.
+Pathologic stage group: III
+ICD-10-CM: C54.1
+Electronically signed by the attending pathologist (fictional).

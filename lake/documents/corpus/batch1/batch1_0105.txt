@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26105    Patient: Dana Abbott (fictional)
+Date of procedure: 2026-06-16
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: adenocarcinoma of the left upper lobe of the lung.
+Family history of breast and colon cancer.
+Pathologic stage group: IV
+ICD-10-CM: C34.1
+Electronically signed by the attending pathologist (fictional).

@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26235    Patient: Gus Ford (fictional)
+Date of procedure: 2026-10-23
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: high-grade urothelial carcinoma of the urinary bladder.
+No evidence of disease in the contralateral side.
+Pathologic stage group: III
+ICD-10-CM: C67.9
+Electronically signed by the attending pathologist (fictional).

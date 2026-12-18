@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26367    Patient: Ben Novak (fictional)
+Date of procedure: 2026-09-26
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: pancreatic adenocarcinoma, distal pancreatectomy.
+History of benign thyroid nodule.
+Comment: the differential diagnosis includes metastasis from the pancreas.
+Pathologic stage group: 0
+Electronically signed by the attending pathologist (fictional).

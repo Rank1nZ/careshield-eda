@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26472    Patient: Pia Evans (fictional)
+Date of procedure: 2026-11-12
+Clinical history: screening finding.
+FINAL DIAGNOSIS: chronic lymphocytic leukemia, peripheral blood and marrow.
+Flow cytometry confirms a clonal population.
+Bone scan negative.
+Pathologic stage group: III
+ICD-10-CM: C91.1
+Electronically signed by the attending pathologist (fictional).

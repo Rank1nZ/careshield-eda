@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26282    Patient: Mei Jones (fictional)
+Date of procedure: 2026-09-26
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: clear cell renal cell carcinoma of the left kidney, radical nephrectomy.
+Renal vein not involved.
+History of benign thyroid nodule.
+Pathologic stage group: II
+ICD-10-CM: C64.1
+Electronically signed by the attending pathologist (fictional).

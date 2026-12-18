@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26237    Patient: Dana Lopez (fictional)
+Date of procedure: 2026-04-20
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: invasive urothelial carcinoma of the bladder wall.
+Metastatic deposits are seen in the liver.
+Pathologic stage group: III
+ICD-10-CM: C67.9
+Electronically signed by the attending pathologist (fictional).

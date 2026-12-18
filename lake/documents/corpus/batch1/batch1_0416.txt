@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26416    Patient: Gus Ortiz (fictional)
+Date of procedure: 2026-06-03
+Clinical history: screening finding.
+FINAL DIAGNOSIS: follicular carcinoma of the thyroid gland.
+History of benign thyroid nodule.
+Pathologic stage group: I
+ICD-10-CM: C73
+Electronically signed by the attending pathologist (fictional).

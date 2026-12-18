@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26336    Patient: Lena Moss (fictional)
+Date of procedure: 2026-08-04
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: uterine serous carcinoma, total hysterectomy specimen.
+Small lung nodules are noted on imaging.
+Pathologic stage group: II
+ICD-10-CM: C54.1
+Electronically signed by the attending pathologist (fictional).

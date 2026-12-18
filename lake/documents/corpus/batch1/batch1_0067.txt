@@ -1,0 +1,11 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26067    Patient: Kofi Lopez (fictional)
+Date of procedure: 2026-04-21
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: prostatic adenocarcinoma in 6 of 12 core biopsies.
+Perineural invasion present.
+Small lung nodules are noted on imaging.
+Comment: the differential diagnosis includes metastasis from the breast.
+Pathologic stage group: III
+ICD-10-CM: C61
+Electronically signed by the attending pathologist (fictional).

@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26172    Patient: June Kim (fictional)
+Date of procedure: 2026-02-05
+Clinical history: screening finding.
+FINAL DIAGNOSIS: malignant melanoma of the skin of the back, Breslow thickness 2.1 mm.
+Prior basal cell carcinoma of the face, excised.
+Pathologic stage group: IV
+ICD-10-CM: C43.6
+Electronically signed by the attending pathologist (fictional).

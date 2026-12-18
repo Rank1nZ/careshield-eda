@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26210    Patient: June Cruz (fictional)
+Date of procedure: 2026-01-25
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: high-grade urothelial carcinoma of the urinary bladder.
+Small lung nodules are noted on imaging.
+Pathologic stage group: I
+ICD-10-CM: C67.9
+Electronically signed by the attending pathologist (fictional).

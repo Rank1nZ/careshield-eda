@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26140    Patient: Ben Moss (fictional)
+Date of procedure: 2026-02-16
+Clinical history: screening finding.
+FINAL DIAGNOSIS: adenocarcinoma of the ascending colon.
+Mismatch repair proteins intact.
+No evidence of disease in the contralateral side.
+Comment: the differential diagnosis includes metastasis from the lung.
+AJCC stage IV
+Electronically signed by the attending pathologist (fictional).

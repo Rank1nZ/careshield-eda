@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26114    Patient: Ana Ito (fictional)
+Date of procedure: 2026-09-26
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: adenocarcinoma of the left upper lobe of the lung.
+Visceral pleural invasion not identified.
+Metastatic deposits are seen in the liver.
+Pathologic stage group: I
+ICD-10-CM: C34.9
+Electronically signed by the attending pathologist (fictional).

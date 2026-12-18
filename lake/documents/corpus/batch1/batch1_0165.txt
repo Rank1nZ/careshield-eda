@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26165    Patient: Kofi Kim (fictional)
+Date of procedure: 2026-03-04
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: superficial spreading melanoma of the right arm.
+Mitotic rate 3 per square millimetre.
+Small lung nodules are noted on imaging.
+Pathologic stage group: III
+ICD-10-CM: C43.6
+Electronically signed by the attending pathologist (fictional).

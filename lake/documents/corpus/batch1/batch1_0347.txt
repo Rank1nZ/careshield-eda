@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26347    Patient: Lena Abbott (fictional)
+Date of procedure: 2026-08-12
+Clinical history: screening finding.
+FINAL DIAGNOSIS: endometrioid adenocarcinoma of the endometrium, FIGO grade 1.
+Two lymph nodes are involved by tumor.
+Pathologic stage group: II
+ICD-10-CM: C55
+Electronically signed by the attending pathologist (fictional).

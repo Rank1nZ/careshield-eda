@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26228    Patient: Dana Ortiz (fictional)
+Date of procedure: 2026-01-02
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: invasive urothelial carcinoma of the bladder wall.
+Detrusor muscle present and involved.
+History of benign thyroid nodule.
+Pathologic stage group: 0
+ICD-10-CM: C67.2
+Electronically signed by the attending pathologist (fictional).

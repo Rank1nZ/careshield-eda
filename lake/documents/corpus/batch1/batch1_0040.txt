@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26040    Patient: Chen Evans (fictional)
+Date of procedure: 2026-06-28
+Clinical history: screening finding.
+FINAL DIAGNOSIS: invasive ductal carcinoma of the left breast.
+HER2 by IHC 1+.
+Family history of breast and colon cancer.
+Pathologic stage group: IV
+ICD-10-CM: C50.4
+Electronically signed by the attending pathologist (fictional).

@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26332    Patient: Lena Gupta (fictional)
+Date of procedure: 2026-08-07
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: endometrioid adenocarcinoma of the endometrium, FIGO grade 1.
+Myometrial invasion less than half.
+Small lung nodules are noted on imaging.
+Pathologic stage group: III
+ICD-10-CM: C55
+Electronically signed by the attending pathologist (fictional).

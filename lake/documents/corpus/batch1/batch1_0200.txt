@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26200    Patient: Eli Ford (fictional)
+Date of procedure: 2026-07-28
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: superficial spreading melanoma of the left arm.
+Mitotic rate 3 per square millimetre.
+No evidence of disease in the contralateral side.
+Pathologic stage group: II
+ICD-10-CM: C43.5
+Electronically signed by the attending pathologist (fictional).

@@ -1,0 +1,11 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26260    Patient: Gus Gupta (fictional)
+Date of procedure: 2026-02-21
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: diffuse large B-cell lymphoma, excisional lymph node biopsy.
+Tumor cells are positive for CD20.
+Prior basal cell carcinoma of the face, excised.
+Comment: the differential diagnosis includes metastasis from the pancreas.
+Pathologic stage group: IV
+ICD-10-CM: C82.9
+Electronically signed by the attending pathologist (fictional).

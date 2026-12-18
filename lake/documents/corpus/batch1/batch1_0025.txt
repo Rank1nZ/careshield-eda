@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26025    Patient: Pia Evans (fictional)
+Date of procedure: 2026-01-01
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: invasive lobular carcinoma, right breast, upper outer quadrant.
+HER2 by IHC 1+.
+Bone scan negative.
+Pathologic stage group: II
+ICD-10-CM: C50.2
+Electronically signed by the attending pathologist (fictional).

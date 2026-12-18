@@ -1,0 +1,8 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26013    Patient: Ben Park (fictional)
+Date of procedure: 2026-09-13
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: ductal carcinoma of the breast with lymphovascular invasion.
+Family history of breast and colon cancer.
+Pathologic stage group: I
+Electronically signed by the attending pathologist (fictional).

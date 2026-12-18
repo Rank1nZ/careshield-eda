@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26480    Patient: Ben Cruz (fictional)
+Date of procedure: 2026-05-04
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: chronic lymphocytic leukemia, peripheral blood and marrow.
+No evidence of disease in the contralateral side.
+AJCC stage III
+ICD-10-CM: C91.1
+Electronically signed by the attending pathologist (fictional).

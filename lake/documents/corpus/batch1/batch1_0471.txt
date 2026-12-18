@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26471    Patient: Ivan Hale (fictional)
+Date of procedure: 2026-08-10
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: acute myeloid leukemia, bone marrow biopsy with 45 percent blasts.
+Flow cytometry confirms a clonal population.
+Prior basal cell carcinoma of the face, excised.
+Pathologic stage group: II
+ICD-10-CM: C92.0
+Electronically signed by the attending pathologist (fictional).

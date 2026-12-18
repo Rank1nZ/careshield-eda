@@ -1,0 +1,18 @@
+{% extends "base.html" %}{% block title %}Policy {{ p.policy_number }}{% endblock %}
+{% block content %}
+<h1>Policy {{ p.policy_number }} <span class="tag {{ p.policy_status }}">{{ p.policy_status }}</span></h1>
+<p class="sub">{{ p.application.plan.plan_name }} plan · {{ p.monthly_premium|money }} per month · {{ p.effective_date }} to {{ p.term_end_date }} · issued in {{ p.issue_state_code }}</p>
+<h2>Parties</h2>
+<table><tr><th>Role</th><th>Customer</th><th>From</th></tr>
+{% for pp in p.parties %}<tr><td>{{ pp.party_role_code }}</td><td>{{ pp.customer.first_name }} {{ pp.customer.last_name }}</td><td>{{ pp.start_date }}</td></tr>{% endfor %}
+</table>
+<h2>Invoices and payments</h2>
+<table><tr><th>Invoice</th><th>Period</th><th class="num">Amount</th><th>Status</th><th>Payments</th></tr>
+{% for i in p.invoices %}<tr><td>{{ i.invoice_number }}</td><td>{{ i.billing_period_start }} – {{ i.billing_period_end }}</td>
+<td class="num">{{ i.amount_due|money }}</td><td><span class="tag {{ i.invoice_status }}">{{ i.invoice_status }}</span></td>
+<td>{% for pay in i.payments %}{{ pay.payment_date }} {{ pay.payment_method }} {{ pay.amount_paid|money }} <span class="tag {{ pay.payment_status }}">{{ pay.payment_status }}</span><br>{% endfor %}</td></tr>{% endfor %}
+</table>
+{% if p.claims %}<h2>Claims</h2><table><tr><th>Claim</th><th>Filed</th><th>Status</th></tr>
+{% for c in p.claims %}<tr><td><a href="{{ url_for('customer.claim', claim_number=c.claim_number) }}">{{ c.claim_number }}</a></td><td>{{ c.filed_date }}</td><td><span class="tag {{ c.claim_status }}">{{ c.claim_status }}</span></td></tr>{% endfor %}
+</table>{% endif %}
+{% endblock %}

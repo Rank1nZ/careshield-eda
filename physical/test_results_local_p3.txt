@@ -1,0 +1,162 @@
+SET
+--- Negative tests (business rules) ---
+                                                expect_error                                                 
+-------------------------------------------------------------------------------------------------------------
+ PASS  A.2-1 policy from a declined application  -> rejected: A.2-1: application 9 is DECLINED, not APPROVED
+(1 row)
+
+                                                                  expect_error                                                                   
+-------------------------------------------------------------------------------------------------------------------------------------------------
+ PASS  A.2-2 policy without owner, payer and insured  -> rejected: A.2-2: policy CS-99999992 needs one owner, one payer and at least one insured
+(1 row)
+
+                                                                expect_error                                                                 
+---------------------------------------------------------------------------------------------------------------------------------------------
+ PASS  A.2-2 second current owner on a policy  -> rejected: duplicate key value violates unique constraint "ux_policy_party_one_owner_payer"
+(1 row)
+
+                                                                                expect_error                                                                                
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ PASS  A.2-3 claim for a customer who is not insured on the policy  -> rejected: insert or update on table "claim" violates foreign key constraint "fk_claim_insured_party"
+(1 row)
+
+                                                                                expect_error                                                                                
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ PASS  A.2-4 approve a cancer type not covered by the Basic plan  -> rejected: A.2-4/5: claim CL-99999994 cannot be APPROVED: cancer type LEUK is not covered by plan Basic
+(1 row)
+
+                                                                           expect_error                                                                           
+------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ PASS  A.2-4 approve a diagnosis inside the waiting period  -> rejected: A.2-4/5: claim CL-99999995 cannot be APPROVED: diagnosis falls inside the waiting period
+(1 row)
+
+                                                                                   expect_error                                                                                    
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ PASS  A.2-5 approved amount above the benefit  -> rejected: A.2-4/5: claim CL-00000005 cannot be APPROVED: approved amount must be set and may not exceed the benefit of 10000.00
+(1 row)
+
+                                                                    expect_error                                                                    
+----------------------------------------------------------------------------------------------------------------------------------------------------
+ PASS  A.2-5 benefit payment above the approved amount  -> rejected: A.2-5: payments on claim CL-00000002 would exceed the approved amount 25000.00
+(1 row)
+
+                                                                 expect_error                                                                 
+----------------------------------------------------------------------------------------------------------------------------------------------
+ PASS  A.2-5 benefit payment on a denied claim  -> rejected: A.2-5: claim CL-00000001 is DENIED, benefits can only be paid on approved claims
+(1 row)
+
+                                                              expect_error                                                               
+-----------------------------------------------------------------------------------------------------------------------------------------
+ PASS  A.2-6 overlapping address periods  -> rejected: conflicting key value violates exclusion constraint "customer_address_no_overlap"
+(1 row)
+
+                                                                      expect_error                                                                      
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+ PASS  Domain check: invalid ZIP code  -> rejected: new row for relation "customer_address" violates check constraint "customer_address_zip_code_check"
+(1 row)
+
+                                                                         expect_error                                                                          
+---------------------------------------------------------------------------------------------------------------------------------------------------------------
+ PASS  One invoice per policy and billing period  -> rejected: duplicate key value violates unique constraint "invoice_policy_number_billing_period_start_key"
+(1 row)
+
+--- Positive tests ---
+                           result                           
+------------------------------------------------------------
+ PASS  S5 uncovered claim recorded, status synced to DENIED
+(1 row)
+
+                           result                           
+------------------------------------------------------------
+ PASS  S1 new policy with owner, payer and insured accepted
+(1 row)
+
+--- Row counts ---
+          table_name          | rows  
+------------------------------+-------
+ application                  |   930
+ application_document         |   930
+ cancer_incidence_stat        |  8568
+ cancer_type                  |    12
+ claim                        |   150
+ claim_document               |   366
+ claim_payment                |    93
+ claim_status_history         |     0
+ claim_status_history_default |     0
+ claim_status_history_y2021   |     0
+ claim_status_history_y2022   |     8
+ claim_status_history_y2023   |    44
+ claim_status_history_y2024   |    32
+ claim_status_history_y2025   |   240
+ claim_status_history_y2026   |   648
+ claim_status_history_y2027   |     0
+ claims_forecast              |   240
+ customer                     |  1000
+ customer_address             |  1116
+ customer_interaction         |     0
+ customer_interaction_default |     0
+ customer_interaction_y2021   |     0
+ customer_interaction_y2022   |     6
+ customer_interaction_y2023   |    32
+ customer_interaction_y2024   |   114
+ customer_interaction_y2025   |   352
+ customer_interaction_y2026   |  1096
+ customer_interaction_y2027   |     0
+ data_asset                   |    16
+ document                     |  2002
+ employee                     |    24
+ invoice                      | 11215
+ model_run                    |     3
+ model_run_input              |     4
+ mv_claims_vs_incidence       |  1680
+ mv_premium_monthly           |  1100
+ mv_state_risk_profile        |   102
+ party_role                   |     3
+ payment                      |     0
+ payment_default              |     0
+ payment_y2021                |    50
+ payment_y2022                |   414
+ payment_y2023                |  1634
+ payment_y2024                |  3590
+ payment_y2025                |  6816
+ payment_y2026                |  9780
+ payment_y2027                |     0
+ plan                         |     5
+ plan_coverage                |    54
+ policy                       |   719
+ policy_party                 |  2248
+ product                      |     2
+ risk_measure                 |    15
+ risk_segment                 |     4
+ state                        |    51
+ state_population             |   714
+ state_risk_factor            |   730
+ state_risk_score             |    49
+(58 rows)
+
+--- Claims by residence state (rule A.2-6 view) ---
+ residence_state_code | claims | approved_or_paid 
+----------------------+--------+------------------
+ NY                   |     67 |               40
+ PA                   |     29 |               18
+ NJ                   |     19 |               11
+ CT                   |     18 |               10
+ MA                   |     17 |               12
+(5 rows)
+
+--- Documents linked to claims (structured <-> unstructured) ---
+ claim_number |     purpose      | extracted_icd10 | date_matches 
+--------------+------------------+-----------------+--------------
+ CL-00000001  | PATHOLOGY_REPORT | C83.3           | t
+ CL-00000002  | PATHOLOGY_REPORT | C64.9           | t
+ CL-00000003  | PATHOLOGY_REPORT | C34.9           | t
+ CL-00000004  | PATHOLOGY_REPORT | C34.9           | t
+ CL-00000005  | PATHOLOGY_REPORT | C34.9           | t
+(5 rows)
+
+--- JSONB search: pathology reports with stage IV extracted by OCR ---
+ stage_iv_reports 
+------------------
+               39
+(1 row)
+

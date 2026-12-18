@@ -1,0 +1,11 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26207    Patient: June Diaz (fictional)
+Date of procedure: 2026-10-09
+Clinical history: screening finding.
+FINAL DIAGNOSIS: invasive urothelial carcinoma of the bladder wall.
+Detrusor muscle present and involved.
+Two lymph nodes are involved by tumor.
+Comment: the differential diagnosis includes metastasis from the lung.
+AJCC stage IV
+ICD-10-CM: C67.9
+Electronically signed by the attending pathologist (fictional).

@@ -1,0 +1,11 @@
+id,use_case,rows,logical_ms,physical_ms,speedup,logical_buffers,physical_buffers,logical_plan,physical_plan
+B1,Dunning run: unpaid invoices due before a date,46265,44.546,53.933,0.8,10989,12813,Bitmap Heap Scan (invoice),Bitmap Heap Scan (invoice)
+B2,Billing history of one policy,32,0.148,0.035,4.2,38,5,Bitmap Heap Scan (invoice),Index Scan (invoice_policy_number_billing_period_start_key)
+B3,Monthly payment report (one month),3,48.638,8.799,5.5,11754,392,Seq Scan (payment),Bitmap Heap Scan (payment_y2025)
+B4,Adjuster work queue,356,1.956,0.422,4.6,205,174,Seq Scan (claim),Bitmap Heap Scan (claim)
+B5,Customer login / quote lookup by e-mail,1,42.146,0.034,1239.6,1360,4,Seq Scan (customer),Index Scan (ux_customer_email_ci)
+B6,Call-centre search on part of a name,35,52.0,0.665,78.2,1360,69,Seq Scan (customer),Bitmap Heap Scan (customer)
+B7,Customer portal: my current policies,3,0.045,0.049,0.9,7,7,Bitmap Heap Scan (policy_party),Index Only Scan (ix_policy_party_customer)
+B8,Claims against incidence for one state,168,22.502,0.12,187.5,1336,12,Seq Scan (state),Seq Scan (mv_claims_vs_incidence)
+B9,Monthly premium KPI dashboard (2026),100,2564.315,0.11,23312.0,3429123,9,Seq Scan (invoice),Bitmap Heap Scan (mv_premium_monthly)
+B10,Archive and remove payments of 2021-2023,114074,112.305,6.897,16.3,,,"DELETE (sequential scan, dead tuples left for VACUUM)",DETACH + DROP of 3 yearly partitions

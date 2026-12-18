@@ -1,0 +1,6 @@
+SYNTHETIC SAMPLE - CALL_TRANSCRIPT
+Channel: PHONE   Time: 2026-10-02 18:45:00
+Policy: CS-00000197   Topic: COVERAGE_QUESTION
+
+Customer: Does my Basic plan cover thyroid cancer?
+Agent: The Basic plan covers six cancer types. Thyroid cancer is covered in the Standard and Premium plans.

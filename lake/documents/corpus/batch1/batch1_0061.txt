@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26061    Patient: Ivan Hale (fictional)
+Date of procedure: 2026-02-04
+Clinical history: screening finding.
+FINAL DIAGNOSIS: prostatic adenocarcinoma in 6 of 12 core biopsies.
+No evidence of disease in the contralateral side.
+Pathologic stage group: 0
+ICD-10-CM: C61
+Electronically signed by the attending pathologist (fictional).

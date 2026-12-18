@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26271    Patient: Ben Ortiz (fictional)
+Date of procedure: 2026-01-17
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: diffuse large B-cell lymphoma, excisional lymph node biopsy.
+Tumor cells are positive for CD20.
+Small lung nodules are noted on imaging.
+Pathologic stage group: II
+ICD-10-CM: C82.9
+Electronically signed by the attending pathologist (fictional).

@@ -1,0 +1,11 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26046    Patient: Fatima Moss (fictional)
+Date of procedure: 2026-11-18
+Clinical history: screening finding.
+FINAL DIAGNOSIS: prostatic adenocarcinoma in 6 of 12 core biopsies.
+Perineural invasion present.
+Prior basal cell carcinoma of the face, excised.
+Comment: the differential diagnosis includes metastasis from the lung.
+Pathologic stage group: II
+ICD-10-CM: C61
+Electronically signed by the attending pathologist (fictional).

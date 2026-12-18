@@ -1,0 +1,11 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26185    Patient: Eli Novak (fictional)
+Date of procedure: 2026-03-17
+Clinical history: screening finding.
+FINAL DIAGNOSIS: superficial spreading melanoma of the right arm.
+Mitotic rate 3 per square millimetre.
+Bone scan negative.
+Comment: the differential diagnosis includes metastasis from the uterus.
+Pathologic stage group: IV
+ICD-10-CM: C43.5
+Electronically signed by the attending pathologist (fictional).

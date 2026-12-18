@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26415    Patient: Fatima Ortiz (fictional)
+Date of procedure: 2026-04-02
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: papillary thyroid carcinoma, total thyroidectomy.
+Extrathyroidal extension absent.
+Family history of breast and colon cancer.
+Pathologic stage group: I
+ICD-10-CM: C73
+Electronically signed by the attending pathologist (fictional).

@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26151    Patient: Nora Evans (fictional)
+Date of procedure: 2026-08-22
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: adenocarcinoma of the sigmoid colon, moderately differentiated.
+Mismatch repair proteins intact.
+Bone scan negative.
+Pathologic stage group: III
+ICD-10-CM: C20
+Electronically signed by the attending pathologist (fictional).

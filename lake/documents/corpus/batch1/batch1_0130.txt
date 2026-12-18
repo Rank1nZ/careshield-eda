@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26130    Patient: Gus Ortiz (fictional)
+Date of procedure: 2026-04-27
+Clinical history: screening finding.
+FINAL DIAGNOSIS: rectal adenocarcinoma invading the muscularis propria.
+Mismatch repair proteins intact.
+Bone scan negative.
+AJCC stage III
+Electronically signed by the attending pathologist (fictional).

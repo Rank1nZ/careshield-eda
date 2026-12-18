@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26011    Patient: Eli Abbott (fictional)
+Date of procedure: 2026-07-18
+Clinical history: screening finding.
+FINAL DIAGNOSIS: ductal carcinoma of the breast with lymphovascular invasion.
+Estrogen receptor positive.
+Family history of breast and colon cancer.
+Pathologic stage group: IV
+ICD-10-CM: C50.2
+Electronically signed by the attending pathologist (fictional).

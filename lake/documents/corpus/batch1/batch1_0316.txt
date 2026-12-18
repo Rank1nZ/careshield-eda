@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26316    Patient: June Abbott (fictional)
+Date of procedure: 2026-02-18
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: clear cell renal cell carcinoma of the right kidney, radical nephrectomy.
+Bone scan negative.
+Comment: the differential diagnosis includes metastasis from the pancreas.
+Pathologic stage group: I
+ICD-10-CM: C64.9
+Electronically signed by the attending pathologist (fictional).

@@ -1,0 +1,52 @@
+state_code,state_fips,state_name,census_region,is_operating
+AL,01,Alabama,South,False
+AK,02,Alaska,West,False
+AZ,04,Arizona,West,False
+AR,05,Arkansas,South,False
+CA,06,California,West,False
+CO,08,Colorado,West,False
+CT,09,Connecticut,Northeast,True
+DE,10,Delaware,South,False
+DC,11,District of Columbia,South,False
+FL,12,Florida,South,False
+GA,13,Georgia,South,False
+HI,15,Hawaii,West,False
+ID,16,Idaho,West,False
+IL,17,Illinois,Midwest,False
+IN,18,Indiana,Midwest,False
+IA,19,Iowa,Midwest,False
+KS,20,Kansas,Midwest,False
+KY,21,Kentucky,South,False
+LA,22,Louisiana,South,False
+ME,23,Maine,Northeast,False
+MD,24,Maryland,South,False
+MA,25,Massachusetts,Northeast,True
+MI,26,Michigan,Midwest,False
+MN,27,Minnesota,Midwest,False
+MS,28,Mississippi,South,False
+MO,29,Missouri,Midwest,False
+MT,30,Montana,West,False
+NE,31,Nebraska,Midwest,False
+NV,32,Nevada,West,False
+NH,33,New Hampshire,Northeast,False
+NJ,34,New Jersey,Northeast,True
+NM,35,New Mexico,West,False
+NY,36,New York,Northeast,True
+NC,37,North Carolina,South,False
+ND,38,North Dakota,Midwest,False
+OH,39,Ohio,Midwest,False
+OK,40,Oklahoma,South,False
+OR,41,Oregon,West,False
+PA,42,Pennsylvania,Northeast,True
+RI,44,Rhode Island,Northeast,False
+SC,45,South Carolina,South,False
+SD,46,South Dakota,Midwest,False
+TN,47,Tennessee,South,False
+TX,48,Texas,South,False
+UT,49,Utah,West,False
+VT,50,Vermont,Northeast,False
+VA,51,Virginia,South,False
+WA,53,Washington,West,False
+WV,54,West Virginia,South,False
+WI,55,Wisconsin,Midwest,False
+WY,56,Wyoming,West,False

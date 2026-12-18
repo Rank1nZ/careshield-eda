@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26404    Patient: Lena Park (fictional)
+Date of procedure: 2026-01-18
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: papillary thyroid carcinoma, total thyroidectomy.
+History of benign thyroid nodule.
+Comment: the differential diagnosis includes metastasis from the thyroid.
+AJCC stage I
+ICD-10-CM: C73
+Electronically signed by the attending pathologist (fictional).

@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26051    Patient: Eli Hale (fictional)
+Date of procedure: 2026-01-17
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: acinar adenocarcinoma of the prostate, Gleason score 4+3=7.
+Metastatic deposits are seen in the liver.
+Pathologic stage group: I
+ICD-10-CM: C61
+Electronically signed by the attending pathologist (fictional).

@@ -1,0 +1,33 @@
+digraph U {
+graph [splines=true pad=0.3 fontname="Helvetica" outputorder=nodesfirst];
+node [fontname="Helvetica" color="#333333"]; edge [color="#333333" arrowsize=0.7 fontname="Helvetica" fontsize=10];
+"sys" [shape=box style=rounded width=6.4 height=7.3 fixedsize=true pos="331,234!" color="#777777" label="CareShield quote-and-policy application" labelloc=t fontsize=13];
+"cust" [shape=none image="actor.png" imagescale=true width=0.45 height=0.8 fixedsize=true labelloc=b label="" pos="22,266!"]; "cust_l" [shape=plaintext label="Customer" fontsize=12 pos="22,222!"];
+"uw" [shape=none image="actor.png" imagescale=true width=0.45 height=0.8 fixedsize=true labelloc=b label="" pos="648,338!"]; "uw_l" [shape=plaintext label="Underwriter" fontsize=12 pos="648,294!"];
+"pay" [shape=none image="actor.png" imagescale=true width=0.45 height=0.8 fixedsize=true labelloc=b label="" pos="648,166!"]; "pay_l" [shape=plaintext label="Payment processor\n(external)" fontsize=12 pos="648,121!"];
+"rules" [shape=none image="actor.png" imagescale=true width=0.45 height=0.8 fixedsize=true labelloc=b label="" pos="648,432!"]; "rules_l" [shape=plaintext label="Rules engine\n(system)" fontsize=12 pos="648,387!"];
+"u1" [shape=ellipse width=2.25 height=0.62 fixedsize=true label="UC1 Get a quote" fontsize=11 pos="223,454!"];
+"u2" [shape=ellipse width=2.25 height=0.62 fixedsize=true label="UC2 Register / sign in" fontsize=11 pos="223,371!"];
+"u3" [shape=ellipse width=2.25 height=0.62 fixedsize=true label="UC3 Submit application" fontsize=11 pos="223,288!"];
+"u4" [shape=ellipse width=2.25 height=0.62 fixedsize=true label="UC4 Upload ID and forms" fontsize=11 pos="439,252!"];
+"u5" [shape=ellipse width=2.45 height=0.62 fixedsize=true label="UC5 Decide on application" fontsize=11 pos="439,432!"];
+"u6" [shape=ellipse width=2.45 height=0.62 fixedsize=true label="UC6 Review referred\napplication" fontsize=11 pos="439,342!"];
+"u7" [shape=ellipse width=2.25 height=0.62 fixedsize=true label="UC7 Accept offer and sign" fontsize=11 pos="223,187!"];
+"u8" [shape=ellipse width=2.25 height=0.62 fixedsize=true label="UC8 Pay first premium" fontsize=11 pos="439,166!"];
+"u9" [shape=ellipse width=2.45 height=0.62 fixedsize=true label="UC9 Issue policy and\nsend documents" fontsize=11 pos="439,54!"];
+"u10" [shape=ellipse width=1.9 height=0.62 fixedsize=true label="UC10 Track status" fontsize=11 pos="209,86!"];
+"cust" -> "u1" [arrowhead=none];
+"cust" -> "u2" [arrowhead=none];
+"cust" -> "u3" [arrowhead=none];
+"cust" -> "u7" [arrowhead=none];
+"cust" -> "u10" [arrowhead=none];
+"rules" -> "u5" [arrowhead=none];
+"uw" -> "u6" [arrowhead=none];
+"pay" -> "u8" [arrowhead=none];
+"u3" -> "u4" [style=dashed arrowhead=open xlabel="«include»"];
+"u3" -> "u2" [style=dashed arrowhead=open xlabel="«include»"];
+"u6" -> "u5" [style=dashed arrowhead=open xlabel="«extend»"];
+"u3" -> "u5" [style=dashed arrowhead=open xlabel="«include»"];
+"u7" -> "u8" [style=dashed arrowhead=open xlabel="«include»"];
+"u9" -> "u7" [style=dashed arrowhead=open xlabel="«include»" constraint=false];
+}

@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26283    Patient: Eli Lopez (fictional)
+Date of procedure: 2026-11-23
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: clear cell renal cell carcinoma of the right kidney, radical nephrectomy.
+Renal vein not involved.
+Metastatic deposits are seen in the liver.
+AJCC stage III
+ICD-10-CM: C64.1
+Electronically signed by the attending pathologist (fictional).

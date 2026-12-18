@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26357    Patient: Kofi Moss (fictional)
+Date of procedure: 2026-01-05
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: uterine serous carcinoma, total hysterectomy specimen.
+Family history of breast and colon cancer.
+Comment: the differential diagnosis includes metastasis from the skin.
+AJCC stage II
+ICD-10-CM: C55
+Electronically signed by the attending pathologist (fictional).

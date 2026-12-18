@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26401    Patient: Eli Baker (fictional)
+Date of procedure: 2026-03-22
+Clinical history: screening finding.
+FINAL DIAGNOSIS: papillary thyroid carcinoma, total thyroidectomy.
+History of benign thyroid nodule.
+Pathologic stage group: IV
+ICD-10-CM: C73
+Electronically signed by the attending pathologist (fictional).

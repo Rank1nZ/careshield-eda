@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26256    Patient: Ben Jones (fictional)
+Date of procedure: 2026-03-04
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: poorly differentiated carcinoma, primary site favored to be lymph node, see comment.
+Tumor cells are positive for CD20.
+Two lymph nodes are involved by tumor.
+Pathologic stage group: III
+ICD-10-CM: C82.9
+Electronically signed by the attending pathologist (fictional).

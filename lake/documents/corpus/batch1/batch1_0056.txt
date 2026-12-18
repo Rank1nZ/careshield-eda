@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26056    Patient: Fatima Moss (fictional)
+Date of procedure: 2026-08-22
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: prostatic adenocarcinoma in 6 of 12 core biopsies.
+Perineural invasion present.
+Family history of breast and colon cancer.
+Pathologic stage group: I
+ICD-10-CM: C61
+Electronically signed by the attending pathologist (fictional).

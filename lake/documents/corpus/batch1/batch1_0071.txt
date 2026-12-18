@@ -1,0 +1,11 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26071    Patient: Ivan Cruz (fictional)
+Date of procedure: 2026-05-26
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: acinar adenocarcinoma of the prostate, Gleason score 4+3=7.
+Perineural invasion present.
+Small lung nodules are noted on imaging.
+Comment: the differential diagnosis includes metastasis from the skin.
+Pathologic stage group: 0
+ICD-10-CM: C61
+Electronically signed by the attending pathologist (fictional).

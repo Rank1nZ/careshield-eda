@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26426    Patient: Ana Gupta (fictional)
+Date of procedure: 2026-10-06
+Clinical history: screening finding.
+FINAL DIAGNOSIS: follicular carcinoma of the thyroid gland.
+Extrathyroidal extension absent.
+Bone scan negative.
+Pathologic stage group: II
+ICD-10-CM: C73
+Electronically signed by the attending pathologist (fictional).

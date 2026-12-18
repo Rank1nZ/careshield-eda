@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26294    Patient: Kofi Ford (fictional)
+Date of procedure: 2026-03-11
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: papillary renal cell carcinoma, partial nephrectomy.
+Two lymph nodes are involved by tumor.
+Pathologic stage group: II
+ICD-10-CM: C64.9
+Electronically signed by the attending pathologist (fictional).

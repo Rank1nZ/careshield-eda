@@ -1,0 +1,11 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26147    Patient: June Ortiz (fictional)
+Date of procedure: 2026-05-22
+Clinical history: screening finding.
+FINAL DIAGNOSIS: adenocarcinoma of the sigmoid colon, moderately differentiated.
+Mismatch repair proteins intact.
+Two lymph nodes are involved by tumor.
+Comment: the differential diagnosis includes metastasis from the kidney.
+Pathologic stage group: 0
+ICD-10-CM: C18.2
+Electronically signed by the attending pathologist (fictional).

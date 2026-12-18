@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26127    Patient: Ben Moss (fictional)
+Date of procedure: 2026-08-26
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: adenocarcinoma of the ascending colon.
+History of benign thyroid nodule.
+AJCC stage II
+ICD-10-CM: C18.2
+Electronically signed by the attending pathologist (fictional).

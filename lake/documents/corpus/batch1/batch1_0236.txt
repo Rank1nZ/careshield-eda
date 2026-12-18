@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26236    Patient: Gus Abbott (fictional)
+Date of procedure: 2026-08-14
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: invasive urothelial carcinoma of the bladder wall.
+Detrusor muscle present and involved.
+Metastatic deposits are seen in the liver.
+Pathologic stage group: I
+ICD-10-CM: C67.9
+Electronically signed by the attending pathologist (fictional).

@@ -1,0 +1,11 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26146    Patient: Kofi Hale (fictional)
+Date of procedure: 2026-01-18
+Clinical history: screening finding.
+FINAL DIAGNOSIS: adenocarcinoma of the ascending colon.
+Mismatch repair proteins intact.
+History of benign thyroid nodule.
+Comment: the differential diagnosis includes metastasis from the thyroid.
+Pathologic stage group: II
+ICD-10-CM: C18.7
+Electronically signed by the attending pathologist (fictional).

@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26018    Patient: Omar Diaz (fictional)
+Date of procedure: 2026-11-11
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: invasive lobular carcinoma, right breast, upper outer quadrant.
+Estrogen receptor positive.
+Metastatic deposits are seen in the liver.
+Pathologic stage group: IV
+ICD-10-CM: C50.4
+Electronically signed by the attending pathologist (fictional).

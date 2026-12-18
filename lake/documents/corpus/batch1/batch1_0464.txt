@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26464    Patient: Omar Kim (fictional)
+Date of procedure: 2026-01-28
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: chronic lymphocytic leukemia, peripheral blood and marrow.
+Small lung nodules are noted on imaging.
+AJCC stage III
+ICD-10-CM: C92.0
+Electronically signed by the attending pathologist (fictional).

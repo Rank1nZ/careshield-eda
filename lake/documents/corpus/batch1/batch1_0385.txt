@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26385    Patient: Pia Lopez (fictional)
+Date of procedure: 2026-10-16
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: pancreatic adenocarcinoma, distal pancreatectomy.
+Perineural invasion is extensive.
+Bone scan negative.
+AJCC stage I
+ICD-10-CM: C25.0
+Electronically signed by the attending pathologist (fictional).

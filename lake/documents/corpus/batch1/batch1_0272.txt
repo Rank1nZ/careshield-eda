@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26272    Patient: Gus Evans (fictional)
+Date of procedure: 2026-10-16
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: follicular lymphoma, grade 2, cervical lymph node.
+Prior basal cell carcinoma of the face, excised.
+Comment: the differential diagnosis includes metastasis from the bladder.
+Pathologic stage group: I
+ICD-10-CM: C83.3
+Electronically signed by the attending pathologist (fictional).

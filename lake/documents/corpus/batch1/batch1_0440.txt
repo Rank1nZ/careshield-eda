@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26440    Patient: Dana Kim (fictional)
+Date of procedure: 2026-06-18
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: papillary thyroid carcinoma, total thyroidectomy.
+Extrathyroidal extension absent.
+Bone scan negative.
+Pathologic stage group: II
+Electronically signed by the attending pathologist (fictional).

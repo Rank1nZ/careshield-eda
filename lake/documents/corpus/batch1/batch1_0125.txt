@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26125    Patient: Hana Ito (fictional)
+Date of procedure: 2026-02-10
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: adenocarcinoma of the sigmoid colon, moderately differentiated.
+Mismatch repair proteins intact.
+Small lung nodules are noted on imaging.
+AJCC stage I
+ICD-10-CM: C18.2
+Electronically signed by the attending pathologist (fictional).

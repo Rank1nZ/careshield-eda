@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26413    Patient: Pia Baker (fictional)
+Date of procedure: 2026-06-03
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: follicular carcinoma of the thyroid gland.
+Extrathyroidal extension absent.
+History of benign thyroid nodule.
+Pathologic stage group: II
+ICD-10-CM: C73
+Electronically signed by the attending pathologist (fictional).

@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26369    Patient: Ivan Park (fictional)
+Date of procedure: 2026-11-14
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: ductal adenocarcinoma of the head of the pancreas.
+History of benign thyroid nodule.
+AJCC stage II
+ICD-10-CM: C25.9
+Electronically signed by the attending pathologist (fictional).

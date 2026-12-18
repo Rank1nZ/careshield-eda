@@ -1,0 +1,11 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26182    Patient: Ben Hale (fictional)
+Date of procedure: 2026-03-28
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: superficial spreading melanoma of the right arm.
+Mitotic rate 3 per square millimetre.
+History of benign thyroid nodule.
+Comment: the differential diagnosis includes metastasis from the prostate.
+AJCC stage III
+ICD-10-CM: C43.6
+Electronically signed by the attending pathologist (fictional).

@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26265    Patient: June Abbott (fictional)
+Date of procedure: 2026-02-27
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: diffuse large B-cell lymphoma, excisional lymph node biopsy.
+Tumor cells are positive for CD20.
+Two lymph nodes are involved by tumor.
+Pathologic stage group: II
+ICD-10-CM: C83.3
+Electronically signed by the attending pathologist (fictional).

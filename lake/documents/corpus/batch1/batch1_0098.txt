@@ -1,0 +1,11 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26098    Patient: Chen Gupta (fictional)
+Date of procedure: 2026-08-21
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: squamous cell carcinoma of the right lower lobe bronchus.
+Visceral pleural invasion not identified.
+History of benign thyroid nodule.
+Comment: the differential diagnosis includes metastasis from the uterus.
+AJCC stage III
+ICD-10-CM: C34.9
+Electronically signed by the attending pathologist (fictional).

@@ -1,0 +1,23 @@
+{% extends "base.html" %}{% block title %}Analytics{% endblock %}
+{% block content %}
+<h1>Business dashboard</h1>
+<p class="sub">Reads the materialized views and the model results written back by the pipeline.</p>
+<div class="kpis">
+  <div class="kpi"><b>{{ funnel.quote_requests }}</b><span>quote requests</span></div>
+  <div class="kpi"><b>{{ funnel.applications }}</b><span>applications from quotes</span></div>
+  <div class="kpi"><b>{{ funnel.policies }}</b><span>policies issued from quotes</span></div>
+</div>
+<h2>Premium in {{ latest.strftime('%B %Y') if latest else '–' }} (mv_premium_monthly)</h2>
+<table><tr><th>State</th><th class="num">Billed</th><th class="num">Collected</th><th class="num">Overdue invoices</th></tr>
+{% for s, b, c, o in premium %}<tr><td>{{ s }}</td><td class="num">{{ b|money }}</td><td class="num">{{ c|money }}</td><td class="num">{{ o }}</td></tr>{% endfor %}
+</table>
+<h2>Actual against expected claims this year (champion forecast)</h2>
+<table><tr><th>State</th><th class="num">Actual</th><th class="num">Expected</th><th class="num">A/E</th></tr>
+{% for r in ae %}<tr><td>{{ r.state_code }}</td><td class="num">{{ r.actual_claims }}</td><td class="num">{{ r.expected_claims }}</td><td class="num">{{ r.ae_ratio }}</td></tr>{% endfor %}
+</table>
+<p class="sub">A/E well above 1 means the claims experience is worse than population incidence predicts: a trigger for a rate review. (The synthetic claims are not calibrated to incidence.)</p>
+<h2>State risk index (champion risk model)</h2>
+<table><tr><th>State</th><th class="num">Predicted cancer prevalence</th><th class="num">Risk index</th><th class="num">Adults in high-cancer segment</th><th>Model version</th></tr>
+{% for s, v in risk %}<tr><td>{{ s.state_code }}</td><td class="num">{{ s.predicted_cancer_pct }}%</td><td class="num">{{ s.risk_index }}</td><td class="num">{{ s.pct_adults_high_risk_seg }}%</td><td>{{ v }}</td></tr>{% endfor %}
+</table>
+{% endblock %}

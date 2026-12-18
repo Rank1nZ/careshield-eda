@@ -1,0 +1,11 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26381    Patient: Mei Kim (fictional)
+Date of procedure: 2026-10-27
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: pancreatic adenocarcinoma, distal pancreatectomy.
+Perineural invasion is extensive.
+History of benign thyroid nodule.
+Comment: the differential diagnosis includes metastasis from the prostate.
+AJCC stage II
+ICD-10-CM: C25.0
+Electronically signed by the attending pathologist (fictional).

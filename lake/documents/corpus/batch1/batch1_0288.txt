@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26288    Patient: Ana Diaz (fictional)
+Date of procedure: 2026-01-09
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: clear cell renal cell carcinoma of the left kidney, radical nephrectomy.
+Renal vein not involved.
+Family history of breast and colon cancer.
+Pathologic stage group: 0
+ICD-10-CM: C64.9
+Electronically signed by the attending pathologist (fictional).

@@ -1,0 +1,11 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26395    Patient: Hana Ford (fictional)
+Date of procedure: 2026-11-27
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: pancreatic adenocarcinoma, distal pancreatectomy.
+Perineural invasion is extensive.
+Small lung nodules are noted on imaging.
+Comment: the differential diagnosis includes metastasis from the bone marrow.
+Pathologic stage group: II
+ICD-10-CM: C25.9
+Electronically signed by the attending pathologist (fictional).

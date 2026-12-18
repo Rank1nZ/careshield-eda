@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26374    Patient: Nora Diaz (fictional)
+Date of procedure: 2026-05-18
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: ductal adenocarcinoma of the head of the pancreas.
+Perineural invasion is extensive.
+Prior basal cell carcinoma of the face, excised.
+AJCC stage I
+ICD-10-CM: C25.9
+Electronically signed by the attending pathologist (fictional).

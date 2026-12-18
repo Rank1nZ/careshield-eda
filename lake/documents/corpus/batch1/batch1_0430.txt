@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26430    Patient: Mei Lopez (fictional)
+Date of procedure: 2026-02-07
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: papillary thyroid carcinoma, total thyroidectomy.
+Extrathyroidal extension absent.
+History of benign thyroid nodule.
+Pathologic stage group: I
+ICD-10-CM: C73
+Electronically signed by the attending pathologist (fictional).

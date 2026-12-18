@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26029    Patient: Lena Abbott (fictional)
+Date of procedure: 2026-02-12
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: ductal carcinoma of the breast with lymphovascular invasion.
+Bone scan negative.
+Pathologic stage group: III
+ICD-10-CM: C50.2
+Electronically signed by the attending pathologist (fictional).

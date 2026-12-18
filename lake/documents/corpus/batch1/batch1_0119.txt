@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26119    Patient: June Ford (fictional)
+Date of procedure: 2026-03-24
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: adenocarcinoma of the right upper lobe of the lung.
+Visceral pleural invasion not identified.
+No evidence of disease in the contralateral side.
+AJCC stage I
+ICD-10-CM: C34.9
+Electronically signed by the attending pathologist (fictional).

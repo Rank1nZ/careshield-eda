@@ -1,0 +1,11 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26397    Patient: Fatima Hale (fictional)
+Date of procedure: 2026-03-18
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: poorly differentiated carcinoma, primary site favored to be pancreas, see comment.
+Perineural invasion is extensive.
+Family history of breast and colon cancer.
+Comment: the differential diagnosis includes metastasis from the bladder.
+AJCC stage I
+ICD-10-CM: C25.9
+Electronically signed by the attending pathologist (fictional).

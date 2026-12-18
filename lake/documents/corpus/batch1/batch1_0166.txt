@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26166    Patient: Pia Ford (fictional)
+Date of procedure: 2026-05-16
+Clinical history: screening finding.
+FINAL DIAGNOSIS: superficial spreading melanoma of the left arm.
+Mitotic rate 3 per square millimetre.
+Family history of breast and colon cancer.
+AJCC stage III
+ICD-10-CM: C43.5
+Electronically signed by the attending pathologist (fictional).

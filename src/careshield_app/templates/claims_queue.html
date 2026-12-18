@@ -1,0 +1,17 @@
+{% extends "base.html" %}{% block title %}Claims queue{% endblock %}
+{% block content %}
+<h1>Claims queue</h1>
+<form method="get" class="grid" style="max-width:420px"><label>Adjuster<select name="adjuster" onchange="this.form.submit()">
+{% for a in adjusters %}<option value="{{ a.employee_id }}" {% if a.employee_id==emp %}selected{% endif %}>{{ a.name }}</option>{% endfor %}</select></label></form>
+<p class="sub">Most urgent first: priority 1 = stage III/IV, 3 = the document model is unsure (check the type first).</p>
+<table><tr><th>Priority</th><th>Claim</th><th>Filed</th><th>Insured</th><th>Cancer type</th><th>Model reading</th><th>Status</th></tr>
+{% for c in queue %}{% set rep = (c.document_links|selectattr('purpose','equalto','PATHOLOGY_REPORT')|list) %}
+{% set e = (rep[0].document.extracted if rep else None) or {} %}
+<tr><td><span class="tag p{{ c.triage_priority }}">{{ c.triage_priority }}</span></td>
+<td><a href="{{ url_for('staff.claim_review', claim_number=c.claim_number) }}">{{ c.claim_number }}</a></td><td>{{ c.filed_date }}</td>
+<td>{{ c.insured.first_name }} {{ c.insured.last_name }}</td><td>{{ c.cancer_type.cancer_type_name }}</td>
+<td>{% if e %}{{ e.get('cancer_type_code') }} · {{ '%.0f'|format(100*(e.get('confidence') or 0)) }}% · stage {{ e.get('stage') or '?' }}{% endif %}</td>
+<td><span class="tag {{ c.claim_status }}">{{ c.claim_status }}</span></td></tr>
+{% else %}<tr><td colspan="7">The queue is empty.</td></tr>{% endfor %}
+</table>
+{% endblock %}

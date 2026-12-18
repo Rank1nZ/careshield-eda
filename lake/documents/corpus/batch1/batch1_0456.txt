@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26456    Patient: Pia Novak (fictional)
+Date of procedure: 2026-02-06
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: chronic lymphocytic leukemia, peripheral blood and marrow.
+Flow cytometry confirms a clonal population.
+Bone scan negative.
+Comment: the differential diagnosis includes metastasis from the kidney.
+AJCC stage III
+Electronically signed by the attending pathologist (fictional).

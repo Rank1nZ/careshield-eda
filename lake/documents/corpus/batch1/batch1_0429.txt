@@ -1,0 +1,11 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26429    Patient: Fatima Evans (fictional)
+Date of procedure: 2026-01-24
+Clinical history: screening finding.
+FINAL DIAGNOSIS: follicular carcinoma of the thyroid gland.
+Extrathyroidal extension absent.
+Family history of breast and colon cancer.
+Comment: the differential diagnosis includes metastasis from the lymph node.
+AJCC stage II
+ICD-10-CM: C73
+Electronically signed by the attending pathologist (fictional).

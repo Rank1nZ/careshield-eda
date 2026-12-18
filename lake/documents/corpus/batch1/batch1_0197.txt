@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26197    Patient: Gus Abbott (fictional)
+Date of procedure: 2026-02-23
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: superficial spreading melanoma of the right arm.
+Two lymph nodes are involved by tumor.
+AJCC stage I
+ICD-10-CM: C43.9
+Electronically signed by the attending pathologist (fictional).

@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26145    Patient: Eli Novak (fictional)
+Date of procedure: 2026-10-17
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: adenocarcinoma of the ascending colon.
+No evidence of disease in the contralateral side.
+Pathologic stage group: III
+ICD-10-CM: C20
+Electronically signed by the attending pathologist (fictional).

@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26307    Patient: Hana Novak (fictional)
+Date of procedure: 2026-11-04
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: papillary renal cell carcinoma, partial nephrectomy.
+No evidence of disease in the contralateral side.
+Comment: the differential diagnosis includes metastasis from the bladder.
+Pathologic stage group: I
+ICD-10-CM: C64.1
+Electronically signed by the attending pathologist (fictional).

@@ -1,0 +1,11 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26078    Patient: Fatima Ford (fictional)
+Date of procedure: 2026-04-11
+Clinical history: screening finding.
+FINAL DIAGNOSIS: acinar adenocarcinoma of the prostate, Gleason score 4+3=7.
+Perineural invasion present.
+Prior basal cell carcinoma of the face, excised.
+Comment: the differential diagnosis includes metastasis from the pancreas.
+AJCC stage II
+ICD-10-CM: C61
+Electronically signed by the attending pathologist (fictional).

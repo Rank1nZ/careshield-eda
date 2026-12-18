@@ -1,0 +1,23 @@
+{% extends "base.html" %}{% block title %}Apply{% endblock %}
+{% block content %}
+<h1>Apply for {{ q.plan.product.product_name }} – {{ q.plan.plan_name }}</h1>
+<p class="sub">Quoted monthly premium {{ q.monthly_premium|money }} · state {{ q.state_code }} · date of birth {{ q.date_of_birth }}</p>
+<div class="card">
+<form method="post" enctype="multipart/form-data" class="grid">
+  <label>First name<input name="first_name" required></label>
+  <label>Last name<input name="last_name" required></label>
+  <label>E-mail (your sign-in)<input type="email" name="email" required></label>
+  <label>Phone<input name="phone"></label>
+  <label>Gender<select name="gender"><option value="F">Female</option><option value="M">Male</option><option value="X">Other</option></select></label>
+  <label>Address<input name="address_line1" required></label>
+  <label>City<input name="city" required></label>
+  <label>ZIP code<input name="zip_code" required pattern="[0-9]{5}"></label>
+  <label>Requested start date<input type="date" name="effective_date" value="{{ today }}" min="{{ today }}"></label>
+  {% for key, text in questions.items() %}
+  <label style="grid-column:1/-1">{{ text }}<select name="{{ key }}"><option value="no">No</option><option value="yes">Yes</option></select></label>
+  {% endfor %}
+  <label style="grid-column:1/-1">Identity document (PDF, PNG or JPG)<input type="file" name="id_document" accept=".pdf,.png,.jpg,.txt"></label>
+  <div><button>Submit application</button></div>
+</form>
+</div>
+{% endblock %}

@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26189    Patient: Dana Gupta (fictional)
+Date of procedure: 2026-07-11
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: poorly differentiated carcinoma, primary site favored to be skin, see comment.
+Family history of breast and colon cancer.
+Comment: the differential diagnosis includes metastasis from the lymph node.
+Pathologic stage group: I
+ICD-10-CM: C43.5
+Electronically signed by the attending pathologist (fictional).

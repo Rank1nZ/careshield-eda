@@ -1,0 +1,11 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26351    Patient: Lena Lopez (fictional)
+Date of procedure: 2026-11-15
+Clinical history: screening finding.
+FINAL DIAGNOSIS: uterine serous carcinoma, total hysterectomy specimen.
+Myometrial invasion less than half.
+Metastatic deposits are seen in the liver.
+Comment: the differential diagnosis includes metastasis from the breast.
+AJCC stage II
+ICD-10-CM: C54.1
+Electronically signed by the attending pathologist (fictional).

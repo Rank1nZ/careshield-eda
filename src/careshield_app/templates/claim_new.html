@@ -1,0 +1,16 @@
+{% extends "base.html" %}{% block title %}File a claim{% endblock %}
+{% block content %}
+<h1>File a claim</h1>
+<p class="sub">Attach the pathology report. It is read automatically; you do not need to type the diagnosis.</p>
+<div class="card">
+<form method="post" enctype="multipart/form-data" class="grid">
+  <label>Policy number<input name="policy_number" required placeholder="CS-00000001" value="{{ form.get('policy_number','') }}"></label>
+  <label>E-mail of the insured person<input type="email" name="email" required value="{{ form.get('email','') }}"></label>
+  <label>Date of diagnosis<input type="date" name="diagnosis_date" required max="{{ today }}" value="{{ form.get('diagnosis_date','') }}"></label>
+  <label>Cancer type (optional)<select name="cancer_type_code"><option value="">Read it from the report</option>
+    {% for t in types %}<option value="{{ t.cancer_type_code }}">{{ t.cancer_type_name }}</option>{% endfor %}</select></label>
+  <label style="grid-column:1/-1">Pathology report (PDF or TXT)<input type="file" name="report" required accept=".pdf,.txt"></label>
+  <div><button>Submit claim</button></div>
+</form>
+</div>
+{% endblock %}

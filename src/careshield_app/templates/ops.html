@@ -1,0 +1,30 @@
+{% extends "base.html" %}{% block title %}Pipeline and models{% endblock %}
+{% block content %}
+<h1>Data pipeline and model registry</h1>
+<p class="sub">Runs automatically (schedule, file events in the lake, application events); can also be started here.</p>
+<div class="card">
+<form method="post" action="{{ url_for('ops.run_now') }}" style="display:flex;gap:14px;align-items:center;flex-wrap:wrap">
+  <button>Run pipeline now</button><label class="inline"><input type="checkbox" name="force" value="1"> Re-train all models</label>
+  <span class="sub" style="margin:0">Inbox: {{ inbox|length }} new file(s) · confirmed labels: {{ labels.get('CORPUS',0) }} seed corpus, {{ labels.get('ADJUSTER',0) }} adjusters ·
+  re-train after {{ cfg.RETRAIN_MIN_NEW_LABELS }} new labels · confidence threshold {{ cfg.CONFIDENCE_THRESHOLD }}</span>
+</form></div>
+<h2>Pipeline runs</h2>
+<table><tr><th>Run</th><th>Trigger</th><th>Started</th><th>Status</th><th class="num">Changed files</th><th class="num">New documents</th><th class="num">Trained</th><th class="num">Promoted</th><th>Document model step</th></tr>
+{% for r in runs %}<tr><td>{{ r.pipeline_run_id }}</td><td>{{ r.trigger_type }}</td><td>{{ r.started_at.strftime('%Y-%m-%d %H:%M:%S') }}</td>
+<td><span class="tag {{ r.run_status }}">{{ r.run_status }}</span></td><td class="num">{{ r.changed_assets }}</td><td class="num">{{ r.new_documents }}</td>
+<td class="num">{{ r.models_trained }}</td><td class="num">{{ r.models_promoted }}</td>
+<td>{{ ((r.summary or {}).get('document_model') or {}).get('action','') }} {{ ((r.summary or {}).get('document_model') or {}).get('note','') }}</td></tr>
+{% else %}<tr><td colspan="9">No run yet.</td></tr>{% endfor %}
+</table>
+<h2>Model registry</h2>
+<table><tr><th>Family</th><th>Version</th><th>Trained</th><th>Status</th><th class="num">Rows</th><th>Key metrics</th><th>Decision</th></tr>
+{% for m in models %}{% set k = m.metrics or {} %}<tr><td>{{ m.model_family }}</td><td>{{ m.model_version }}</td><td>{{ m.run_ts.strftime('%Y-%m-%d %H:%M') }}</td>
+<td><span class="tag {{ m.status }}">{{ m.status }}</span></td><td class="num">{{ m.training_rows or '' }}</td>
+<td>{% for key in ['macro_f1','accuracy','low_confidence_share','r2','mae','residual_gap_income_q1_q4','silhouette'] %}{% if key in k %}{{ key }} {{ k[key] }}; {% endif %}{% endfor %}{% if 'mape_pct' in k %}MAPE {{ k.mape_pct }}{% endif %}</td>
+<td>{{ m.decision_note or '' }}</td></tr>{% endfor %}
+</table>
+<h2>Watched source files (data lake)</h2>
+<table><tr><th>Asset</th><th>Zone</th><th>SHA-256</th><th>Last change</th></tr>
+{% for a in assets %}<tr><td>{{ a.asset_name }}</td><td>{{ a.lake_zone }}</td><td><code>{{ (a.sha256 or '')[:16] }}…</code></td><td>{{ a.ingested_at.strftime('%Y-%m-%d %H:%M') }}</td></tr>{% endfor %}
+</table>
+{% endblock %}

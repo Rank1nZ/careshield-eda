@@ -1,0 +1,11 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26032    Patient: Fatima Moss (fictional)
+Date of procedure: 2026-10-15
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: poorly differentiated carcinoma, primary site favored to be breast, see comment.
+Estrogen receptor positive.
+Bone scan negative.
+Comment: the differential diagnosis includes metastasis from the prostate.
+Pathologic stage group: III
+ICD-10-CM: C50.2
+Electronically signed by the attending pathologist (fictional).

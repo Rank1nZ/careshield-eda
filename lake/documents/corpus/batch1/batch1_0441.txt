@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26441    Patient: Lena Ito (fictional)
+Date of procedure: 2026-04-21
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: chronic lymphocytic leukemia, peripheral blood and marrow.
+Flow cytometry confirms a clonal population.
+Metastatic deposits are seen in the liver.
+AJCC stage IV
+ICD-10-CM: C91.1
+Electronically signed by the attending pathologist (fictional).

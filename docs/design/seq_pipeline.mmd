@@ -1,0 +1,27 @@
+sequenceDiagram
+    autonumber
+    participant T as Trigger (schedule / file event / app)
+    participant P as Pipeline orchestrator
+    participant K as Catalog (data_asset)
+    participant I as Inbox (documents/inbox)
+    participant M as Model registry (model_run)
+    participant DB as ODS tables
+    T->>P: run_pipeline(trigger)
+    P->>DB: INSERT pipeline_run (RUNNING)
+    P->>K: SHA-256 of curated sources vs catalog
+    P->>I: register new reports, score with champion
+    P->>M: new confirmed labels since champion? drift?
+    alt enough labels or forced
+        P->>P: train challenger, evaluate with champion on same holdout
+        P->>M: INSERT model_run (CANDIDATE) -> ACTIVE or REJECTED
+        P->>DB: re-score unconfirmed reports, update claim triage
+    end
+    opt source files changed
+        P->>M: re-train M1 + M2 (fairness check), register, decide
+        P->>DB: INSERT state_risk_score, risk_segment
+    end
+    opt incidence data or portfolio changed
+        P->>DB: exposure from policies -> INSERT claims_forecast
+    end
+    P->>DB: SELECT refresh_analytics() (materialized views)
+    P->>DB: UPDATE pipeline_run (SUCCEEDED / NO_CHANGE) and COMMIT

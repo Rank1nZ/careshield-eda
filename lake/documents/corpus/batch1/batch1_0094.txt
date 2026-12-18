@@ -1,0 +1,11 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26094    Patient: Dana Ford (fictional)
+Date of procedure: 2026-04-28
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: squamous cell carcinoma of the left lower lobe bronchus.
+Visceral pleural invasion not identified.
+Bone scan negative.
+Comment: the differential diagnosis includes metastasis from the uterus.
+Pathologic stage group: I
+ICD-10-CM: C34.9
+Electronically signed by the attending pathologist (fictional).

@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26319    Patient: Ivan Ford (fictional)
+Date of procedure: 2026-08-02
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: papillary renal cell carcinoma, partial nephrectomy.
+Renal vein not involved.
+Two lymph nodes are involved by tumor.
+AJCC stage 0
+ICD-10-CM: C64.1
+Electronically signed by the attending pathologist (fictional).

@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26290    Patient: Ivan Evans (fictional)
+Date of procedure: 2026-10-10
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: papillary renal cell carcinoma, partial nephrectomy.
+Renal vein not involved.
+Family history of breast and colon cancer.
+Pathologic stage group: 0
+Electronically signed by the attending pathologist (fictional).

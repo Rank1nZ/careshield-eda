@@ -1,0 +1,16 @@
+measure_code,measure_name,factor_category,unit,data_asset_id
+CSMOKING,Current cigarette smoking among adults,CHANGEABLE_BEHAVIOR,% of adults,5
+BINGE,Binge drinking among adults,CHANGEABLE_BEHAVIOR,% of adults,5
+LPA,No leisure-time physical activity among adults,CHANGEABLE_BEHAVIOR,% of adults,5
+SLEEP,Short sleep duration (<7 hours) among adults,CHANGEABLE_BEHAVIOR,% of adults,5
+MHLTH,Frequent mental distress among adults,CHANGEABLE_BEHAVIOR,% of adults,5
+FOODINSECU,Food insecurity in the past 12 months among adults,HARD_TO_CHANGE,% of adults,5
+OBESITY,Obesity among adults,DISEASE_OUTCOME,% of adults,5
+DIABETES,Diagnosed diabetes among adults,DISEASE_OUTCOME,% of adults,5
+CHD,Coronary heart disease among adults,DISEASE_OUTCOME,% of adults,5
+STROKE,Stroke among adults,DISEASE_OUTCOME,% of adults,5
+HIGHCHOL,High cholesterol among adults who have been screened,DISEASE_OUTCOME,% of adults,5
+COPD,Chronic obstructive pulmonary disease among adults,DISEASE_OUTCOME,% of adults,5
+CANCER,Cancer (non-skin) or melanoma among adults,DISEASE_OUTCOME,% of adults,5
+AQI_MED,Median daily Air Quality Index (days-weighted county mean),SOCIAL_ENVIRONMENTAL,AQI,7
+AQI_UHD,Share of monitored days unhealthy for sensitive groups or worse,SOCIAL_ENVIRONMENTAL,% of days,7

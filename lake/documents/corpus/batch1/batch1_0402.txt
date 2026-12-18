@@ -1,0 +1,11 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26402    Patient: Mei Ito (fictional)
+Date of procedure: 2026-08-13
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: papillary thyroid carcinoma, total thyroidectomy.
+Extrathyroidal extension absent.
+Prior basal cell carcinoma of the face, excised.
+Comment: the differential diagnosis includes metastasis from the lymph node.
+Pathologic stage group: II
+ICD-10-CM: C73
+Electronically signed by the attending pathologist (fictional).

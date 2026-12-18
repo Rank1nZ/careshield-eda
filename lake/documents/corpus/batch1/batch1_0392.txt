@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26392    Patient: Chen Abbott (fictional)
+Date of procedure: 2026-05-05
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: pancreatic adenocarcinoma, distal pancreatectomy.
+Bone scan negative.
+AJCC stage II
+ICD-10-CM: C25.0
+Electronically signed by the attending pathologist (fictional).

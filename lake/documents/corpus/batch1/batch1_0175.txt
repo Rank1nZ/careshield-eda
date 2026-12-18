@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26175    Patient: Fatima Ford (fictional)
+Date of procedure: 2026-10-01
+Clinical history: screening finding.
+FINAL DIAGNOSIS: malignant melanoma of the skin of the back, Breslow thickness 2.1 mm.
+Metastatic deposits are seen in the liver.
+Comment: the differential diagnosis includes metastasis from the prostate.
+Pathologic stage group: 0
+ICD-10-CM: C43.5
+Electronically signed by the attending pathologist (fictional).

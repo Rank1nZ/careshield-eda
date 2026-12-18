@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26157    Patient: Pia Park (fictional)
+Date of procedure: 2026-02-15
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: rectal adenocarcinoma invading the muscularis propria.
+Mismatch repair proteins intact.
+Bone scan negative.
+Pathologic stage group: II
+ICD-10-CM: C20
+Electronically signed by the attending pathologist (fictional).

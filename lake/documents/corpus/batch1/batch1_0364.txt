@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26364    Patient: Fatima Lopez (fictional)
+Date of procedure: 2026-02-21
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: pancreatic adenocarcinoma, distal pancreatectomy.
+Perineural invasion is extensive.
+Bone scan negative.
+Pathologic stage group: IV
+ICD-10-CM: C25.9
+Electronically signed by the attending pathologist (fictional).

@@ -1,0 +1,11 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26158    Patient: Mei Diaz (fictional)
+Date of procedure: 2026-10-03
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: rectal adenocarcinoma invading the muscularis propria.
+Mismatch repair proteins intact.
+History of benign thyroid nodule.
+Comment: the differential diagnosis includes metastasis from the bone marrow.
+Pathologic stage group: III
+ICD-10-CM: C20
+Electronically signed by the attending pathologist (fictional).

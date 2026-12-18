@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26386    Patient: Fatima Ito (fictional)
+Date of procedure: 2026-07-24
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: ductal adenocarcinoma of the head of the pancreas.
+Perineural invasion is extensive.
+Small lung nodules are noted on imaging.
+AJCC stage I
+ICD-10-CM: C25.9
+Electronically signed by the attending pathologist (fictional).

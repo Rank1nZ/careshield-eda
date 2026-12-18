@@ -1,0 +1,11 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26264    Patient: Ben Lopez (fictional)
+Date of procedure: 2026-04-01
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: follicular lymphoma, grade 2, cervical lymph node.
+Tumor cells are positive for CD20.
+Metastatic deposits are seen in the liver.
+Comment: the differential diagnosis includes metastasis from the thyroid.
+Pathologic stage group: III
+ICD-10-CM: C83.3
+Electronically signed by the attending pathologist (fictional).

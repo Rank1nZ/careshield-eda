@@ -1,0 +1,11 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26293    Patient: Chen Cruz (fictional)
+Date of procedure: 2026-10-18
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: clear cell renal cell carcinoma of the left kidney, radical nephrectomy.
+Renal vein not involved.
+No evidence of disease in the contralateral side.
+Comment: the differential diagnosis includes metastasis from the lung.
+Pathologic stage group: III
+ICD-10-CM: C64.9
+Electronically signed by the attending pathologist (fictional).

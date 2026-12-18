@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26327    Patient: Chen Hale (fictional)
+Date of procedure: 2026-03-06
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: endometrioid adenocarcinoma of the endometrium, FIGO grade 1.
+Bone scan negative.
+AJCC stage III
+ICD-10-CM: C55
+Electronically signed by the attending pathologist (fictional).

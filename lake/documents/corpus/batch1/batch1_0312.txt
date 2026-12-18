@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26312    Patient: Hana Ito (fictional)
+Date of procedure: 2026-09-28
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: clear cell renal cell carcinoma of the right kidney, radical nephrectomy.
+Renal vein not involved.
+History of benign thyroid nodule.
+AJCC stage IV
+ICD-10-CM: C64.1
+Electronically signed by the attending pathologist (fictional).

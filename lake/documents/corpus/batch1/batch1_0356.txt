@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26356    Patient: Mei Ford (fictional)
+Date of procedure: 2026-08-14
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: poorly differentiated carcinoma, primary site favored to be uterus, see comment.
+Myometrial invasion less than half.
+No evidence of disease in the contralateral side.
+AJCC stage IV
+Electronically signed by the attending pathologist (fictional).

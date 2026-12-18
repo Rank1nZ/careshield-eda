@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26126    Patient: Pia Jones (fictional)
+Date of procedure: 2026-02-15
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: rectal adenocarcinoma invading the muscularis propria.
+Mismatch repair proteins intact.
+History of benign thyroid nodule.
+Pathologic stage group: I
+ICD-10-CM: C20
+Electronically signed by the attending pathologist (fictional).

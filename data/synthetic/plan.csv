@@ -1,0 +1,6 @@
+plan_id,product_code,plan_name,base_monthly_premium,waiting_period_days,lifetime_max_benefit,min_issue_age,max_issue_age,plan_status
+1,CS-LS,Basic,21.5,90,10000,18,64,ACTIVE
+2,CS-LS,Standard,37.9,30,25000,18,69,ACTIVE
+3,CS-LS,Premium,61.4,30,50000,18,69,ACTIVE
+4,CS-HI,Basic,17.8,30,15000,18,74,ACTIVE
+5,CS-HI,Plus,28.6,30,30000,18,74,ACTIVE

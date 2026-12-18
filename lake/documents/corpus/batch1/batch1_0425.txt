@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26425    Patient: Chen Gupta (fictional)
+Date of procedure: 2026-02-17
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: follicular carcinoma of the thyroid gland.
+Extrathyroidal extension absent.
+History of benign thyroid nodule.
+AJCC stage I
+Electronically signed by the attending pathologist (fictional).

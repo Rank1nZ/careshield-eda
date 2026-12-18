@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26066    Patient: Ivan Diaz (fictional)
+Date of procedure: 2026-10-07
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: acinar adenocarcinoma of the prostate, Gleason score 4+3=7.
+Family history of breast and colon cancer.
+Pathologic stage group: II
+ICD-10-CM: C61
+Electronically signed by the attending pathologist (fictional).

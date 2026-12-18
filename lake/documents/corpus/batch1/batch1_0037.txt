@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26037    Patient: Lena Ford (fictional)
+Date of procedure: 2026-08-15
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: poorly differentiated carcinoma, primary site favored to be breast, see comment.
+HER2 by IHC 1+.
+Metastatic deposits are seen in the liver.
+Pathologic stage group: II
+ICD-10-CM: C50.2
+Electronically signed by the attending pathologist (fictional).

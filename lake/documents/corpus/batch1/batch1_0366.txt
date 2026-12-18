@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26366    Patient: Hana Cruz (fictional)
+Date of procedure: 2026-09-23
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: poorly differentiated carcinoma, primary site favored to be pancreas, see comment.
+Small lung nodules are noted on imaging.
+Pathologic stage group: I
+ICD-10-CM: C25.9
+Electronically signed by the attending pathologist (fictional).

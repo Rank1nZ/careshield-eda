@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26073    Patient: Ana Cruz (fictional)
+Date of procedure: 2026-04-26
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: prostatic adenocarcinoma in 6 of 12 core biopsies.
+Metastatic deposits are seen in the liver.
+Pathologic stage group: I
+ICD-10-CM: C61
+Electronically signed by the attending pathologist (fictional).

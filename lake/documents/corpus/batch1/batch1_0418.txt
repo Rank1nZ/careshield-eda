@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26418    Patient: Hana Cruz (fictional)
+Date of procedure: 2026-02-22
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: papillary thyroid carcinoma, total thyroidectomy.
+No evidence of disease in the contralateral side.
+AJCC stage II
+ICD-10-CM: C73
+Electronically signed by the attending pathologist (fictional).

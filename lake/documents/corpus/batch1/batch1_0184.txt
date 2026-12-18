@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26184    Patient: Dana Evans (fictional)
+Date of procedure: 2026-08-11
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: superficial spreading melanoma of the right arm.
+Mitotic rate 3 per square millimetre.
+Metastatic deposits are seen in the liver.
+Pathologic stage group: II
+ICD-10-CM: C43.9
+Electronically signed by the attending pathologist (fictional).

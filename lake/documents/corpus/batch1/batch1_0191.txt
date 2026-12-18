@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26191    Patient: Ana Diaz (fictional)
+Date of procedure: 2026-11-19
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: malignant melanoma of the skin of the back, Breslow thickness 2.1 mm.
+Mitotic rate 3 per square millimetre.
+Metastatic deposits are seen in the liver.
+Pathologic stage group: II
+ICD-10-CM: C43.6
+Electronically signed by the attending pathologist (fictional).

@@ -1,0 +1,8 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26122    Patient: Lena Jones (fictional)
+Date of procedure: 2026-02-05
+Clinical history: screening finding.
+FINAL DIAGNOSIS: poorly differentiated carcinoma, primary site favored to be colon, see comment.
+Two lymph nodes are involved by tumor.
+Pathologic stage group: II
+Electronically signed by the attending pathologist (fictional).

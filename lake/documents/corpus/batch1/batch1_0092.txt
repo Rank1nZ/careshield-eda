@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26092    Patient: Dana Gupta (fictional)
+Date of procedure: 2026-02-15
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: squamous cell carcinoma of the left lower lobe bronchus.
+Visceral pleural invasion not identified.
+History of benign thyroid nodule.
+Pathologic stage group: I
+ICD-10-CM: C34.9
+Electronically signed by the attending pathologist (fictional).

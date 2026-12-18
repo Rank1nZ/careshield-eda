@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26063    Patient: Hana Baker (fictional)
+Date of procedure: 2026-03-21
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: prostatic adenocarcinoma in 6 of 12 core biopsies.
+Perineural invasion present.
+No evidence of disease in the contralateral side.
+Pathologic stage group: 0
+ICD-10-CM: C61
+Electronically signed by the attending pathologist (fictional).

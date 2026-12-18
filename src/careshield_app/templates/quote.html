@@ -1,0 +1,31 @@
+{% extends "base.html" %}{% block title %}Quote{% endblock %}
+{% block content %}
+<h1>Get a quote</h1>
+<p class="sub">Three answers are enough. The quote is valid for 30 days.</p>
+<div class="card">
+<form method="post" class="grid">
+  <label>Date of birth<input type="date" name="date_of_birth" required value="{{ form.get('date_of_birth','') }}"></label>
+  <label>State of residence<select name="state_code" required>
+    {% for s in states %}<option value="{{ s.state_code }}" {% if form.get('state_code')==s.state_code %}selected{% endif %}>{{ s.state_name }}</option>{% endfor %}
+  </select></label>
+  <label class="inline"><input type="checkbox" name="tobacco_use" value="1" {% if form.get('tobacco_use') %}checked{% endif %}> I used tobacco in the last 12 months</label>
+  <div><button>Show my prices</button></div>
+</form>
+</div>
+{% if quotes %}
+<h2>Your prices</h2>
+<table>
+  <tr><th>Product</th><th>Plan</th><th class="num">Waiting period</th><th class="num">Lifetime max</th>
+      <th class="num">Base</th><th class="num">Age</th><th class="num">Tobacco</th><th class="num">Territory</th><th class="num">Monthly premium</th><th></th></tr>
+  {% for q in quotes %}
+  <tr><td>{{ q.plan.product.product_name }}</td><td>{{ q.plan.plan_name }}</td><td class="num">{{ q.plan.waiting_period_days }} days</td>
+      <td class="num">{{ q.plan.lifetime_max_benefit|money }}</td><td class="num">{{ q.base_monthly_premium|money }}</td>
+      <td class="num">×{{ q.age_factor }}</td><td class="num">×{{ q.tobacco_factor }}</td><td class="num">×{{ q.territory_factor }}</td>
+      <td class="num"><b>{{ q.monthly_premium|money }}</b></td>
+      <td><a class="btn" href="{{ url_for('customer.apply', quote_id=q.quote_id) }}">Apply</a></td></tr>
+  {% endfor %}
+</table>
+<p class="sub" style="margin-top:8px">Territory factor from the risk model run {{ quotes[0].risk_model_run_id or 'n/a (no score for this state: neutral factor)' }};
+only half of the modelled difference is used and it is capped at ±5%.</p>
+{% endif %}
+{% endblock %}

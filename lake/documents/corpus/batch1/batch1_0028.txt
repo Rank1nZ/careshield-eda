@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26028    Patient: Chen Baker (fictional)
+Date of procedure: 2026-09-11
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: invasive ductal carcinoma of the left breast.
+Estrogen receptor positive.
+Two lymph nodes are involved by tumor.
+AJCC stage I
+ICD-10-CM: C50.2
+Electronically signed by the attending pathologist (fictional).

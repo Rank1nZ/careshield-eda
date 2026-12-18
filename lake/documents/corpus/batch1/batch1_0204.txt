@@ -1,0 +1,11 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26204    Patient: Dana Moss (fictional)
+Date of procedure: 2026-09-23
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: invasive urothelial carcinoma of the bladder wall.
+Detrusor muscle present and involved.
+Small lung nodules are noted on imaging.
+Comment: the differential diagnosis includes metastasis from the kidney.
+Pathologic stage group: IV
+ICD-10-CM: C67.9
+Electronically signed by the attending pathologist (fictional).

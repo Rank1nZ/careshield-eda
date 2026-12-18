@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26245    Patient: June Ford (fictional)
+Date of procedure: 2026-02-12
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: follicular lymphoma, grade 2, cervical lymph node.
+Tumor cells are positive for CD20.
+History of benign thyroid nodule.
+AJCC stage III
+ICD-10-CM: C82.9
+Electronically signed by the attending pathologist (fictional).

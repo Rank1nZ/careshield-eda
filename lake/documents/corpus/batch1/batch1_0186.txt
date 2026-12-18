@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26186    Patient: Hana Evans (fictional)
+Date of procedure: 2026-04-23
+Clinical history: screening finding.
+FINAL DIAGNOSIS: poorly differentiated carcinoma, primary site favored to be skin, see comment.
+Mitotic rate 3 per square millimetre.
+History of benign thyroid nodule.
+Pathologic stage group: III
+ICD-10-CM: C43.5
+Electronically signed by the attending pathologist (fictional).

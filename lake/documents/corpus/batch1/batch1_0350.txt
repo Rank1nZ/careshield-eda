@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26350    Patient: Pia Ford (fictional)
+Date of procedure: 2026-03-06
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: endometrioid adenocarcinoma of the endometrium, FIGO grade 1.
+Myometrial invasion less than half.
+No evidence of disease in the contralateral side.
+AJCC stage I
+ICD-10-CM: C55
+Electronically signed by the attending pathologist (fictional).

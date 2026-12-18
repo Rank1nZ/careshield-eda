@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26131    Patient: Kofi Moss (fictional)
+Date of procedure: 2026-05-10
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: rectal adenocarcinoma invading the muscularis propria.
+Small lung nodules are noted on imaging.
+Comment: the differential diagnosis includes metastasis from the colon.
+Pathologic stage group: I
+ICD-10-CM: C18.7
+Electronically signed by the attending pathologist (fictional).

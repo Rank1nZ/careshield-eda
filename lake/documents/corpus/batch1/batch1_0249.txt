@@ -1,0 +1,11 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26249    Patient: Ana Baker (fictional)
+Date of procedure: 2026-07-10
+Clinical history: screening finding.
+FINAL DIAGNOSIS: diffuse large B-cell lymphoma, excisional lymph node biopsy.
+Tumor cells are positive for CD20.
+Metastatic deposits are seen in the liver.
+Comment: the differential diagnosis includes metastasis from the prostate.
+AJCC stage II
+ICD-10-CM: C82.9
+Electronically signed by the attending pathologist (fictional).

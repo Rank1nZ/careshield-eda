@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26238    Patient: Gus Gupta (fictional)
+Date of procedure: 2026-04-21
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: poorly differentiated carcinoma, primary site favored to be bladder, see comment.
+Detrusor muscle present and involved.
+Bone scan negative.
+AJCC stage I
+ICD-10-CM: C67.9
+Electronically signed by the attending pathologist (fictional).

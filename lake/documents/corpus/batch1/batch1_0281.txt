@@ -1,0 +1,11 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26281    Patient: Ben Abbott (fictional)
+Date of procedure: 2026-05-27
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: clear cell renal cell carcinoma of the left kidney, radical nephrectomy.
+Renal vein not involved.
+Bone scan negative.
+Comment: the differential diagnosis includes metastasis from the lung.
+Pathologic stage group: 0
+ICD-10-CM: C64.9
+Electronically signed by the attending pathologist (fictional).

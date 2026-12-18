@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26014    Patient: Kofi Kim (fictional)
+Date of procedure: 2026-06-27
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: invasive ductal carcinoma of the left breast.
+Two lymph nodes are involved by tumor.
+Comment: the differential diagnosis includes metastasis from the breast.
+Pathologic stage group: IV
+ICD-10-CM: C50.2
+Electronically signed by the attending pathologist (fictional).

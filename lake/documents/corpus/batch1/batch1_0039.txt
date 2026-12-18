@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26039    Patient: Lena Baker (fictional)
+Date of procedure: 2026-11-16
+Clinical history: screening finding.
+FINAL DIAGNOSIS: invasive lobular carcinoma, left breast, upper outer quadrant.
+HER2 by IHC 1+.
+History of benign thyroid nodule.
+Pathologic stage group: I
+ICD-10-CM: C50.4
+Electronically signed by the attending pathologist (fictional).

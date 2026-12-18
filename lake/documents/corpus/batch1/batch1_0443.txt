@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26443    Patient: Kofi Ford (fictional)
+Date of procedure: 2026-11-20
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: chronic lymphocytic leukemia, peripheral blood and marrow.
+Flow cytometry confirms a clonal population.
+Two lymph nodes are involved by tumor.
+Pathologic stage group: III
+ICD-10-CM: C91.1
+Electronically signed by the attending pathologist (fictional).

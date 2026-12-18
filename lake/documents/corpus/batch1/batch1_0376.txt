@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26376    Patient: Ivan Lopez (fictional)
+Date of procedure: 2026-10-25
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: pancreatic adenocarcinoma, distal pancreatectomy.
+Perineural invasion is extensive.
+Small lung nodules are noted on imaging.
+Pathologic stage group: IV
+ICD-10-CM: C25.0
+Electronically signed by the attending pathologist (fictional).

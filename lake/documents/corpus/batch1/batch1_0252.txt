@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26252    Patient: Ana Lopez (fictional)
+Date of procedure: 2026-09-26
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: follicular lymphoma, grade 2, cervical lymph node.
+Tumor cells are positive for CD20.
+Two lymph nodes are involved by tumor.
+Pathologic stage group: II
+ICD-10-CM: C82.9
+Electronically signed by the attending pathologist (fictional).

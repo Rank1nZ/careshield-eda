@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26015    Patient: Omar Baker (fictional)
+Date of procedure: 2026-09-27
+Clinical history: screening finding.
+FINAL DIAGNOSIS: poorly differentiated carcinoma, primary site favored to be breast, see comment.
+Bone scan negative.
+AJCC stage III
+ICD-10-CM: C50.9
+Electronically signed by the attending pathologist (fictional).

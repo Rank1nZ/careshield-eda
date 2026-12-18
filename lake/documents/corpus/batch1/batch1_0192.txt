@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26192    Patient: Hana Baker (fictional)
+Date of procedure: 2026-07-18
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: superficial spreading melanoma of the right arm.
+Bone scan negative.
+AJCC stage II
+ICD-10-CM: C43.6
+Electronically signed by the attending pathologist (fictional).

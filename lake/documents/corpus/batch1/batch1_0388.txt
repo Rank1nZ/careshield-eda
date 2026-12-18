@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26388    Patient: Chen Evans (fictional)
+Date of procedure: 2026-05-09
+Clinical history: screening finding.
+FINAL DIAGNOSIS: ductal adenocarcinoma of the head of the pancreas.
+Two lymph nodes are involved by tumor.
+Comment: the differential diagnosis includes metastasis from the bone marrow.
+AJCC stage II
+ICD-10-CM: C25.9
+Electronically signed by the attending pathologist (fictional).

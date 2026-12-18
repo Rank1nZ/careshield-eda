@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26243    Patient: Hana Ito (fictional)
+Date of procedure: 2026-03-26
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: follicular lymphoma, grade 2, cervical lymph node.
+Tumor cells are positive for CD20.
+History of benign thyroid nodule.
+Pathologic stage group: II
+ICD-10-CM: C83.3
+Electronically signed by the attending pathologist (fictional).

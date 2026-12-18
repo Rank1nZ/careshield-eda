@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26321    Patient: Pia Evans (fictional)
+Date of procedure: 2026-07-17
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: endometrioid adenocarcinoma of the endometrium, FIGO grade 1.
+Myometrial invasion less than half.
+Two lymph nodes are involved by tumor.
+AJCC stage I
+ICD-10-CM: C55
+Electronically signed by the attending pathologist (fictional).

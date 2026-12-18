@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26246    Patient: Dana Jones (fictional)
+Date of procedure: 2026-08-28
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: diffuse large B-cell lymphoma, excisional lymph node biopsy.
+No evidence of disease in the contralateral side.
+AJCC stage I
+ICD-10-CM: C82.9
+Electronically signed by the attending pathologist (fictional).

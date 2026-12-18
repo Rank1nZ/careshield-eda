@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26310    Patient: Ben Ito (fictional)
+Date of procedure: 2026-01-06
+Clinical history: screening finding.
+FINAL DIAGNOSIS: clear cell renal cell carcinoma of the right kidney, radical nephrectomy.
+Renal vein not involved.
+Two lymph nodes are involved by tumor.
+AJCC stage IV
+ICD-10-CM: C64.1
+Electronically signed by the attending pathologist (fictional).

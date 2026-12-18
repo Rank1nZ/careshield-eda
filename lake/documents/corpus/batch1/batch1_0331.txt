@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26331    Patient: Hana Baker (fictional)
+Date of procedure: 2026-02-22
+Clinical history: screening finding.
+FINAL DIAGNOSIS: endometrioid adenocarcinoma of the endometrium, FIGO grade 1.
+Myometrial invasion less than half.
+No evidence of disease in the contralateral side.
+Pathologic stage group: I
+Electronically signed by the attending pathologist (fictional).

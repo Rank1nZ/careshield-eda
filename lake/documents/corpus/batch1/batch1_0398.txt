@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26398    Patient: Eli Novak (fictional)
+Date of procedure: 2026-08-04
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: ductal adenocarcinoma of the head of the pancreas.
+Two lymph nodes are involved by tumor.
+Pathologic stage group: III
+ICD-10-CM: C25.0
+Electronically signed by the attending pathologist (fictional).

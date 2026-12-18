@@ -1,0 +1,6 @@
+SYNTHETIC SAMPLE - CALL_TRANSCRIPT
+Channel: PHONE   Time: 2026-01-16 14:10:00
+Policy: CS-00000691   Topic: CLAIM_STATUS
+
+Customer: I sent my pathology report last week. Is my claim approved yet?
+Agent: The report was received and the claim is under review. You should hear from us within ten days.

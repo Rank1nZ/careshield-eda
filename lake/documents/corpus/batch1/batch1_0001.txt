@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26001    Patient: Eli Park (fictional)
+Date of procedure: 2026-05-16
+Clinical history: screening finding.
+FINAL DIAGNOSIS: ductal carcinoma of the breast with lymphovascular invasion.
+HER2 by IHC 1+.
+Bone scan negative.
+Pathologic stage group: III
+Electronically signed by the attending pathologist (fictional).

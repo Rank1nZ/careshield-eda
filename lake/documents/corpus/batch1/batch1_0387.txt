@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26387    Patient: Eli Ito (fictional)
+Date of procedure: 2026-02-15
+Clinical history: screening finding.
+FINAL DIAGNOSIS: pancreatic adenocarcinoma, distal pancreatectomy.
+Perineural invasion is extensive.
+Bone scan negative.
+Pathologic stage group: II
+ICD-10-CM: C25.9
+Electronically signed by the attending pathologist (fictional).

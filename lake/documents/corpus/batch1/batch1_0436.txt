@@ -1,0 +1,8 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26436    Patient: Fatima Lopez (fictional)
+Date of procedure: 2026-07-26
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: follicular carcinoma of the thyroid gland.
+Metastatic deposits are seen in the liver.
+Pathologic stage group: III
+Electronically signed by the attending pathologist (fictional).

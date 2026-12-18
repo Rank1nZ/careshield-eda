@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26284    Patient: Lena Lopez (fictional)
+Date of procedure: 2026-09-16
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: clear cell renal cell carcinoma of the left kidney, radical nephrectomy.
+Renal vein not involved.
+Two lymph nodes are involved by tumor.
+Pathologic stage group: IV
+ICD-10-CM: C64.9
+Electronically signed by the attending pathologist (fictional).

@@ -1,0 +1,104 @@
+>> sql/01_schema.sql
+psql:sql/01_schema.sql:8: NOTICE:  extension "pgcrypto" already exists, skipping
+psql:sql/01_schema.sql:10: NOTICE:  schema "careshield" does not exist, skipping
+>> sql/02_rules.sql
+>> sql/03_views.sql
+>> sql/04_load_synthetic.sql
+ setval 
+--------
+     24
+(1 row)
+
+ setval 
+--------
+      5
+(1 row)
+
+ setval 
+--------
+   1000
+(1 row)
+
+ setval 
+--------
+    930
+(1 row)
+
+ setval 
+--------
+  11142
+(1 row)
+
+ setval 
+--------
+     93
+(1 row)
+
+ setval 
+--------
+    800
+(1 row)
+
+>> sql/06_load_lake.sql
+psql:sql/06_load_lake.sql:5: NOTICE:  truncate cascades to table "model_run_input"
+ setval 
+--------
+     11
+(1 row)
+
+>> sql/07_physical_design.sql
+ create_year_partitions 
+------------------------
+ 
+(1 row)
+
+ setval 
+--------
+  11142
+(1 row)
+
+ create_year_partitions 
+------------------------
+ 
+(1 row)
+
+ create_year_partitions 
+------------------------
+ 
+(1 row)
+
+ setval 
+--------
+    800
+(1 row)
+
+psql:sql/07_physical_design.sql:169: WARNING:  permission denied to vacuum "pg_authid", skipping it
+psql:sql/07_physical_design.sql:169: WARNING:  permission denied to vacuum "pg_subscription", skipping it
+psql:sql/07_physical_design.sql:169: WARNING:  permission denied to vacuum "pg_database", skipping it
+psql:sql/07_physical_design.sql:169: WARNING:  permission denied to vacuum "pg_db_role_setting", skipping it
+psql:sql/07_physical_design.sql:169: WARNING:  permission denied to vacuum "pg_tablespace", skipping it
+psql:sql/07_physical_design.sql:169: WARNING:  permission denied to vacuum "pg_auth_members", skipping it
+psql:sql/07_physical_design.sql:169: WARNING:  permission denied to vacuum "pg_shdepend", skipping it
+psql:sql/07_physical_design.sql:169: WARNING:  permission denied to vacuum "pg_shdescription", skipping it
+psql:sql/07_physical_design.sql:169: WARNING:  permission denied to vacuum "pg_replication_origin", skipping it
+psql:sql/07_physical_design.sql:169: WARNING:  permission denied to vacuum "pg_shseclabel", skipping it
+psql:sql/07_physical_design.sql:169: WARNING:  permission denied to vacuum "pg_parameter_acl", skipping it
+>> sql/08_ml_tables.sql
+psql:sql/08_ml_tables.sql:6: NOTICE:  view "v_claims_forecast_latest" does not exist, skipping
+>> sql/09_load_ml_results.sql
+ setval 
+--------
+      3
+(1 row)
+
+        relname         | relkind 
+------------------------+---------
+ claim_status_history   | p
+ customer_interaction   | p
+ mv_claims_vs_incidence | m
+ mv_premium_monthly     | m
+ mv_state_risk_profile  | m
+ payment                | p
+(6 rows)
+
+>> Done. Rule tests written to physical/test_results_supabase.txt

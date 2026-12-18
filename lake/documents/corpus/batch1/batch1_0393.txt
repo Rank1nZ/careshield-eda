@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26393    Patient: Ivan Novak (fictional)
+Date of procedure: 2026-07-08
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: ductal adenocarcinoma of the head of the pancreas.
+Perineural invasion is extensive.
+Two lymph nodes are involved by tumor.
+AJCC stage II
+ICD-10-CM: C25.0
+Electronically signed by the attending pathologist (fictional).

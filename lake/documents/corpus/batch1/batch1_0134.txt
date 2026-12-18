@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26134    Patient: Gus Kim (fictional)
+Date of procedure: 2026-08-09
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: adenocarcinoma of the sigmoid colon, moderately differentiated.
+Mismatch repair proteins intact.
+Small lung nodules are noted on imaging.
+Pathologic stage group: II
+ICD-10-CM: C20
+Electronically signed by the attending pathologist (fictional).

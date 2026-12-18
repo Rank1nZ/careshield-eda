@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26100    Patient: June Diaz (fictional)
+Date of procedure: 2026-10-07
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: adenocarcinoma of the left upper lobe of the lung.
+Visceral pleural invasion not identified.
+Small lung nodules are noted on imaging.
+AJCC stage III
+ICD-10-CM: C34.9
+Electronically signed by the attending pathologist (fictional).

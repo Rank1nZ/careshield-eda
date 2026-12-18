@@ -1,0 +1,11 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26352    Patient: Gus Jones (fictional)
+Date of procedure: 2026-09-26
+Clinical history: screening finding.
+FINAL DIAGNOSIS: uterine serous carcinoma, total hysterectomy specimen.
+Myometrial invasion less than half.
+Family history of breast and colon cancer.
+Comment: the differential diagnosis includes metastasis from the lymph node.
+Pathologic stage group: IV
+ICD-10-CM: C55
+Electronically signed by the attending pathologist (fictional).

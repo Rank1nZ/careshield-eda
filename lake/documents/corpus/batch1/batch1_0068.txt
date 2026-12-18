@@ -1,0 +1,11 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26068    Patient: Nora Evans (fictional)
+Date of procedure: 2026-05-28
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: prostatic adenocarcinoma in 6 of 12 core biopsies.
+Perineural invasion present.
+Bone scan negative.
+Comment: the differential diagnosis includes metastasis from the uterus.
+Pathologic stage group: II
+ICD-10-CM: C61
+Electronically signed by the attending pathologist (fictional).

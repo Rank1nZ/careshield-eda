@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26070    Patient: Ivan Park (fictional)
+Date of procedure: 2026-02-04
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: acinar adenocarcinoma of the prostate, Gleason score 4+3=7.
+Perineural invasion present.
+History of benign thyroid nodule.
+Pathologic stage group: II
+ICD-10-CM: C61
+Electronically signed by the attending pathologist (fictional).

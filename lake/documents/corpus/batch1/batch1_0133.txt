@@ -1,0 +1,11 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26133    Patient: Chen Baker (fictional)
+Date of procedure: 2026-07-19
+Clinical history: screening finding.
+FINAL DIAGNOSIS: rectal adenocarcinoma invading the muscularis propria.
+Mismatch repair proteins intact.
+Bone scan negative.
+Comment: the differential diagnosis includes metastasis from the kidney.
+AJCC stage II
+ICD-10-CM: C18.2
+Electronically signed by the attending pathologist (fictional).

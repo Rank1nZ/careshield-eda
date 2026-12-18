@@ -1,0 +1,28 @@
+classDiagram
+    direction TB
+    class Customer { customer_id; email; date_of_birth }
+    class Quote { quote_id; monthly_premium; territory_factor }
+    class Application { application_id; application_status; health_answers }
+    class Policy { policy_number; effective_date; policy_status }
+    class PolicyParty { party_role_code }
+    class Invoice { invoice_number; amount_due; invoice_status }
+    class Payment { payment_id; payment_date; amount_paid }
+    class Claim { claim_number; claim_status; triage_priority }
+    class ClaimStatusHistory { status_change_ts; claim_status }
+    class Document { document_id; extracted JSONB; extraction_model }
+    class DocumentLabel { cancer_type_code; label_source }
+    class ModelRun { model_family; model_version; status; metrics }
+    class StateRiskScore { state_code; risk_index }
+    class PipelineRun { trigger_type; run_status; summary }
+    Customer "1" --> "*" Application
+    Quote "1" --> "0..1" Application
+    Application "1" --> "0..1" Policy
+    Policy "1" --> "1..*" PolicyParty
+    Policy "1" --> "*" Invoice
+    Invoice "1" --> "*" Payment
+    Policy "1" --> "*" Claim
+    Claim "1" --> "*" ClaimStatusHistory
+    Claim "*" --> "*" Document : ClaimDocument
+    Document "1" --> "0..1" DocumentLabel
+    ModelRun "1" --> "*" StateRiskScore
+    Quote "*" --> "0..1" ModelRun : risk model

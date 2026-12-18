@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26262    Patient: Dana Evans (fictional)
+Date of procedure: 2026-11-05
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: poorly differentiated carcinoma, primary site favored to be lymph node, see comment.
+No evidence of disease in the contralateral side.
+AJCC stage I
+ICD-10-CM: C83.3
+Electronically signed by the attending pathologist (fictional).

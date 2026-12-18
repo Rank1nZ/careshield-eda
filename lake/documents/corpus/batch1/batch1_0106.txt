@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26106    Patient: June Ford (fictional)
+Date of procedure: 2026-04-09
+Clinical history: screening finding.
+FINAL DIAGNOSIS: squamous cell carcinoma of the left lower lobe bronchus.
+Visceral pleural invasion not identified.
+Metastatic deposits are seen in the liver.
+AJCC stage I
+ICD-10-CM: C34.1
+Electronically signed by the attending pathologist (fictional).

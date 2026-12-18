@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26086    Patient: Lena Cruz (fictional)
+Date of procedure: 2026-11-20
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: poorly differentiated carcinoma, primary site favored to be lung, see comment.
+Bone scan negative.
+Pathologic stage group: I
+ICD-10-CM: C34.1
+Electronically signed by the attending pathologist (fictional).

@@ -1,0 +1,6 @@
+SYNTHETIC SAMPLE - CALL_TRANSCRIPT
+Channel: PHONE   Time: 2026-10-21 20:29:00
+Policy: CS-00000374   Topic: COMPLAINT
+
+Customer: This is the third time I have called and nobody has called me back.
+Agent: I am sorry about that. I have escalated your case to a supervisor today.

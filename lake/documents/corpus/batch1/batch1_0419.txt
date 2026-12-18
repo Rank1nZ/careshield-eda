@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26419    Patient: Lena Evans (fictional)
+Date of procedure: 2026-05-20
+Clinical history: screening finding.
+FINAL DIAGNOSIS: papillary thyroid carcinoma, total thyroidectomy.
+Extrathyroidal extension absent.
+Family history of breast and colon cancer.
+Pathologic stage group: I
+ICD-10-CM: C73
+Electronically signed by the attending pathologist (fictional).

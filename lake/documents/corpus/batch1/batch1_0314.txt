@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26314    Patient: Ivan Cruz (fictional)
+Date of procedure: 2026-01-24
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: clear cell renal cell carcinoma of the left kidney, radical nephrectomy.
+Renal vein not involved.
+Metastatic deposits are seen in the liver.
+AJCC stage II
+ICD-10-CM: C64.9
+Electronically signed by the attending pathologist (fictional).

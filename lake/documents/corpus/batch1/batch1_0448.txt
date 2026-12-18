@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26448    Patient: Hana Moss (fictional)
+Date of procedure: 2026-02-07
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: chronic lymphocytic leukemia, peripheral blood and marrow.
+Flow cytometry confirms a clonal population.
+No evidence of disease in the contralateral side.
+AJCC stage II
+ICD-10-CM: C92.0
+Electronically signed by the attending pathologist (fictional).

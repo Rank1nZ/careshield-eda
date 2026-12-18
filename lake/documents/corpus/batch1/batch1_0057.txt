@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26057    Patient: Mei Moss (fictional)
+Date of procedure: 2026-07-14
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: prostatic adenocarcinoma in 6 of 12 core biopsies.
+Family history of breast and colon cancer.
+Pathologic stage group: I
+ICD-10-CM: C61
+Electronically signed by the attending pathologist (fictional).

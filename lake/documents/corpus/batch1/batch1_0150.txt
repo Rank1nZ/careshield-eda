@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26150    Patient: Kofi Lopez (fictional)
+Date of procedure: 2026-04-08
+Clinical history: screening finding.
+FINAL DIAGNOSIS: rectal adenocarcinoma invading the muscularis propria.
+Mismatch repair proteins intact.
+Prior basal cell carcinoma of the face, excised.
+AJCC stage I
+ICD-10-CM: C18.2
+Electronically signed by the attending pathologist (fictional).

@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26012    Patient: Kofi Park (fictional)
+Date of procedure: 2026-10-13
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: invasive lobular carcinoma, right breast, upper outer quadrant.
+Metastatic deposits are seen in the liver.
+Comment: the differential diagnosis includes metastasis from the thyroid.
+Pathologic stage group: 0
+ICD-10-CM: C50.4
+Electronically signed by the attending pathologist (fictional).

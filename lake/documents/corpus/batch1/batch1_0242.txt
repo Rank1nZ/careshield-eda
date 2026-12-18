@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26242    Patient: Ana Jones (fictional)
+Date of procedure: 2026-11-19
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: diffuse large B-cell lymphoma, excisional lymph node biopsy.
+Small lung nodules are noted on imaging.
+Pathologic stage group: IV
+ICD-10-CM: C82.9
+Electronically signed by the attending pathologist (fictional).

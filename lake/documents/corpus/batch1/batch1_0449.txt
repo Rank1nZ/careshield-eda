@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26449    Patient: Eli Evans (fictional)
+Date of procedure: 2026-04-27
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: acute myeloid leukemia, bone marrow biopsy with 45 percent blasts.
+Flow cytometry confirms a clonal population.
+Small lung nodules are noted on imaging.
+Pathologic stage group: I
+ICD-10-CM: C91.1
+Electronically signed by the attending pathologist (fictional).

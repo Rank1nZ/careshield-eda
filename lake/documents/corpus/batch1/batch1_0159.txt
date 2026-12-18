@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26159    Patient: Nora Novak (fictional)
+Date of procedure: 2026-09-17
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: adenocarcinoma of the ascending colon.
+Small lung nodules are noted on imaging.
+Pathologic stage group: II
+ICD-10-CM: C18.7
+Electronically signed by the attending pathologist (fictional).

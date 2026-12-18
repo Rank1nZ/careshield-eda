@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26149    Patient: Dana Evans (fictional)
+Date of procedure: 2026-02-28
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: rectal adenocarcinoma invading the muscularis propria.
+Family history of breast and colon cancer.
+Comment: the differential diagnosis includes metastasis from the breast.
+Pathologic stage group: II
+Electronically signed by the attending pathologist (fictional).

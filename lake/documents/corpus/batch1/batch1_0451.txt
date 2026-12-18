@@ -1,0 +1,10 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26451    Patient: Ben Ford (fictional)
+Date of procedure: 2026-09-23
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: chronic lymphocytic leukemia, peripheral blood and marrow.
+Flow cytometry confirms a clonal population.
+History of benign thyroid nodule.
+Pathologic stage group: III
+ICD-10-CM: C91.1
+Electronically signed by the attending pathologist (fictional).

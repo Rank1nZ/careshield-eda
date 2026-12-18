@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26155    Patient: Mei Lopez (fictional)
+Date of procedure: 2026-10-04
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: poorly differentiated carcinoma, primary site favored to be colon, see comment.
+Family history of breast and colon cancer.
+Pathologic stage group: 0
+ICD-10-CM: C18.2
+Electronically signed by the attending pathologist (fictional).

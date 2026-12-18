@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26143    Patient: Gus Abbott (fictional)
+Date of procedure: 2026-11-14
+Clinical history: abnormal imaging, rule out malignancy.
+FINAL DIAGNOSIS: poorly differentiated carcinoma, primary site favored to be colon, see comment.
+Bone scan negative.
+AJCC stage II
+ICD-10-CM: C18.2
+Electronically signed by the attending pathologist (fictional).

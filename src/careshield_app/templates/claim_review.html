@@ -1,0 +1,28 @@
+{% extends "base.html" %}{% block title %}Review {{ c.claim_number }}{% endblock %}
+{% block content %}
+<h1>Review claim {{ c.claim_number }} <span class="tag {{ c.claim_status }}">{{ c.claim_status }}</span></h1>
+<p class="sub">Policy {{ c.policy_number }} · diagnosed {{ c.diagnosis_date }} · filed {{ c.filed_date }} · claimed {{ c.claimed_amount|money }}</p>
+{% set e = (report.extracted if report else None) or {} %}
+<div class="card">
+  <b>Document model ({{ report.extraction_model if report else 'no report' }})</b>:
+  {{ e.get('cancer_type_code') }} with {{ '%.0f'|format(100*(e.get('confidence') or 0)) }}% confidence · stage {{ e.get('stage') or 'not found' }} ·
+  ICD-10 {{ e.get('icd10_code') or 'not found' }} · date {{ e.get('diagnosis_date') or 'not found' }}
+  {% if report and report.label %}<br>Confirmed by an adjuster: {{ report.label.cancer_type_code }} (model {{ 'correct' if report.label.model_was_correct else 'corrected' }}){% endif %}
+</div>
+{% if text %}<pre>{{ text }}</pre>{% endif %}
+<div class="card">
+<form method="post" class="grid">
+  <label>Adjuster<select name="employee_id">{% for a in adjusters %}<option value="{{ a.employee_id }}" {% if a.employee_id==c.assigned_employee_id %}selected{% endif %}>{{ a.name }}</option>{% endfor %}</select></label>
+  <label>Confirmed cancer type<select name="cancer_type_code">{% for t in types %}<option value="{{ t.cancer_type_code }}" {% if t.cancer_type_code==(e.get('cancer_type_code') or c.cancer_type_code) %}selected{% endif %}>{{ t.cancer_type_name }}</option>{% endfor %}</select></label>
+  <label>Confirmed stage<select name="stage"><option value="">unknown</option>{% for s in ['0','I','II','III','IV'] %}<option {% if s==e.get('stage') %}selected{% endif %}>{{ s }}</option>{% endfor %}</select></label>
+  <div style="grid-column:1/-1"><button name="action" value="approve">Confirm and approve</button>
+  <button name="action" value="review" class="secondary">Confirm, keep under review</button>
+  <button name="action" value="deny" class="danger">Confirm and deny</button></div>
+</form>
+<p class="sub">The confirmed type and stage are stored as a label (document_label) and used when the document model is re-trained.</p>
+</div>
+<h2>Status history</h2>
+<table><tr><th>Time</th><th>Status</th><th>Note</th></tr>
+{% for h in c.history %}<tr><td>{{ h.status_change_ts.strftime('%Y-%m-%d %H:%M') }}</td><td><span class="tag {{ h.claim_status }}">{{ h.claim_status }}</span></td><td>{{ h.note or '' }}</td></tr>{% endfor %}
+</table>
+{% endblock %}

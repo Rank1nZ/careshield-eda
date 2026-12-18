@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26091    Patient: Hana Ford (fictional)
+Date of procedure: 2026-04-25
+Clinical history: screening finding.
+FINAL DIAGNOSIS: squamous cell carcinoma of the right lower lobe bronchus.
+Small lung nodules are noted on imaging.
+Pathologic stage group: III
+ICD-10-CM: C34.1
+Electronically signed by the attending pathologist (fictional).

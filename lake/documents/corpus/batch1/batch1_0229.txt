@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26229    Patient: Hana Park (fictional)
+Date of procedure: 2026-04-18
+Clinical history: screening finding.
+FINAL DIAGNOSIS: invasive urothelial carcinoma of the bladder wall.
+Two lymph nodes are involved by tumor.
+AJCC stage II
+ICD-10-CM: C67.9
+Electronically signed by the attending pathologist (fictional).

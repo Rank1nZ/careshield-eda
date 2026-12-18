@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26334    Patient: Eli Park (fictional)
+Date of procedure: 2026-05-23
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: endometrioid adenocarcinoma of the endometrium, FIGO grade 1.
+No evidence of disease in the contralateral side.
+AJCC stage IV
+ICD-10-CM: C54.1
+Electronically signed by the attending pathologist (fictional).

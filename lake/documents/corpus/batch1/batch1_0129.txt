@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26129    Patient: Hana Kim (fictional)
+Date of procedure: 2026-01-16
+Clinical history: palpable mass.
+FINAL DIAGNOSIS: rectal adenocarcinoma invading the muscularis propria.
+Family history of breast and colon cancer.
+Pathologic stage group: I
+ICD-10-CM: C18.7
+Electronically signed by the attending pathologist (fictional).

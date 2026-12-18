@@ -1,0 +1,9 @@
+SURGICAL PATHOLOGY REPORT
+Accession: SP-26139    Patient: Dana Abbott (fictional)
+Date of procedure: 2026-06-22
+Clinical history: follow-up of an abnormal laboratory result.
+FINAL DIAGNOSIS: adenocarcinoma of the ascending colon.
+History of benign thyroid nodule.
+Pathologic stage group: II
+ICD-10-CM: C18.2
+Electronically signed by the attending pathologist (fictional).
